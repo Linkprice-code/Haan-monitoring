@@ -6867,9 +6867,9 @@
   },
   "2026-12-24": {
    "haan": {
-    "all": 36,
+    "all": 37,
     "steamcleaner": 10,
-    "bedding": 5,
+    "bedding": 6,
     "steamiron": 14
    },
    "shark": {
@@ -6877,7 +6877,7 @@
     "steamcleaner": 1
    },
    "karcher": {
-    "all": 7,
+    "all": 8,
     "steamcleaner": 2
    },
    "bissell": {
@@ -6893,15 +6893,15 @@
     "steamcleaner": 3
    },
    "blackdecker": {
-    "all": 1
+    "all": 2
    },
    "atocare": {
-    "all": 6,
-    "bedding": 2
+    "all": 9,
+    "bedding": 5
    },
    "raycop": {
-    "all": 16,
-    "bedding": 16
+    "all": 18,
+    "bedding": 18
    },
    "bomann": {
     "all": 11,
@@ -6924,5 +6924,5 @@
    }
   }
  },
- "updatedAt": "2026-12-24T13:54:44.595+09:00"
+ "updatedAt": "2026-12-24T14:11:28.555+09:00"
 }
