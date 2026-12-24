@@ -1,0 +1,6928 @@
+{
+ "queries": {
+  "한경희 청소기": {
+   "brand": "haan",
+   "scope": "all",
+   "from": "2026-12-06",
+   "last": "2026-12-24"
+  },
+  "한경희 다리미": {
+   "brand": "haan",
+   "scope": "all",
+   "from": "2026-10-14",
+   "last": "2026-12-24"
+  },
+  "샤크 청소기": {
+   "brand": "shark",
+   "scope": "all",
+   "from": "2026-12-18",
+   "last": "2026-12-24"
+  },
+  "샤크 다리미": {
+   "brand": "shark",
+   "scope": "all",
+   "from": "2026-06-29",
+   "last": "2026-12-24"
+  },
+  "카처 청소기": {
+   "brand": "karcher",
+   "scope": "all",
+   "from": "2026-10-15",
+   "last": "2026-12-24"
+  },
+  "카처 다리미": {
+   "brand": "karcher",
+   "scope": "all",
+   "from": "2026-06-29",
+   "last": "2026-12-24"
+  },
+  "비쎌 청소기": {
+   "brand": "bissell",
+   "scope": "all",
+   "from": "2026-11-02",
+   "last": "2026-12-24"
+  },
+  "비쎌 다리미": {
+   "brand": "bissell",
+   "scope": "all",
+   "from": "2026-06-29",
+   "last": "2026-12-24"
+  },
+  "에어보나 청소기": {
+   "brand": "airbona",
+   "scope": "all",
+   "from": "2026-06-29",
+   "last": "2026-12-24"
+  },
+  "에어보나 다리미": {
+   "brand": "airbona",
+   "scope": "all",
+   "from": "2026-06-29",
+   "last": "2026-12-24"
+  },
+  "홈앤아트 청소기": {
+   "brand": "homeart",
+   "scope": "all",
+   "from": "2026-11-27",
+   "last": "2026-12-24"
+  },
+  "홈앤아트 다리미": {
+   "brand": "homeart",
+   "scope": "all",
+   "from": "2026-06-29",
+   "last": "2026-12-24"
+  },
+  "블랙앤데커 청소기": {
+   "brand": "blackdecker",
+   "scope": "all",
+   "from": "2026-08-25",
+   "last": "2026-12-24"
+  },
+  "블랙앤데커 다리미": {
+   "brand": "blackdecker",
+   "scope": "all",
+   "from": "2026-06-29",
+   "last": "2026-12-24"
+  },
+  "아토케어 청소기": {
+   "brand": "atocare",
+   "scope": "all",
+   "from": "2026-10-20",
+   "last": "2026-12-24"
+  },
+  "아토케어 다리미": {
+   "brand": "atocare",
+   "scope": "all",
+   "from": "2026-06-29",
+   "last": "2026-12-24"
+  },
+  "레이캅 청소기": {
+   "brand": "raycop",
+   "scope": "all",
+   "from": "2026-09-08",
+   "last": "2026-12-24"
+  },
+  "레이캅 다리미": {
+   "brand": "raycop",
+   "scope": "all",
+   "from": "2026-06-29",
+   "last": "2026-12-24"
+  },
+  "보만 청소기": {
+   "brand": "bomann",
+   "scope": "all",
+   "from": "2026-07-18",
+   "last": "2026-12-24"
+  },
+  "보만 다리미": {
+   "brand": "bomann",
+   "scope": "all",
+   "from": "2026-09-19",
+   "last": "2026-12-24"
+  },
+  "한경희 스팀청소기": {
+   "brand": "haan",
+   "scope": "steamcleaner",
+   "from": "2026-10-30",
+   "last": "2026-12-24"
+  },
+  "샤크 스팀청소기": {
+   "brand": "shark",
+   "scope": "steamcleaner",
+   "from": "2026-09-01",
+   "last": "2026-12-24"
+  },
+  "카처 스팀청소기": {
+   "brand": "karcher",
+   "scope": "steamcleaner",
+   "from": "2026-07-17",
+   "last": "2026-12-24"
+  },
+  "비쎌 스팀청소기": {
+   "brand": "bissell",
+   "scope": "steamcleaner",
+   "from": "2026-10-18",
+   "last": "2026-12-24"
+  },
+  "에어보나 스팀청소기": {
+   "brand": "airbona",
+   "scope": "steamcleaner",
+   "from": "2026-06-29",
+   "last": "2026-12-24"
+  },
+  "홈앤아트 스팀청소기": {
+   "brand": "homeart",
+   "scope": "steamcleaner",
+   "from": "2026-09-01",
+   "last": "2026-12-24"
+  },
+  "한경희 스팀다리미": {
+   "brand": "haan",
+   "scope": "steamiron",
+   "from": "2026-10-13",
+   "last": "2026-12-24"
+  },
+  "보만 스팀다리미": {
+   "brand": "bomann",
+   "scope": "steamiron",
+   "from": "2026-09-19",
+   "last": "2026-12-24"
+  },
+  "필립스 스팀다리미": {
+   "brand": "philips",
+   "scope": "steamiron",
+   "from": "2026-11-15",
+   "last": "2026-12-24"
+  },
+  "끌리젠 스팀다리미": {
+   "brand": "kleezen",
+   "scope": "steamiron",
+   "from": "2026-09-17",
+   "last": "2026-12-24"
+  },
+  "테팔 스팀다리미": {
+   "brand": "tefal",
+   "scope": "steamiron",
+   "from": "2026-10-20",
+   "last": "2026-12-24"
+  },
+  "한경희 침구청소기": {
+   "brand": "haan",
+   "scope": "bedding",
+   "from": "2026-10-07",
+   "last": "2026-12-24"
+  },
+  "아토케어 침구청소기": {
+   "brand": "atocare",
+   "scope": "bedding",
+   "from": "2026-12-16",
+   "last": "2026-12-24"
+  },
+  "레이캅 침구청소기": {
+   "brand": "raycop",
+   "scope": "bedding",
+   "from": "2026-09-05",
+   "last": "2026-12-24"
+  },
+  "에브리봇 침구청소기": {
+   "brand": "everybot",
+   "scope": "bedding",
+   "from": "2026-06-29",
+   "last": "2026-12-24"
+  },
+  "파나소닉 침구청소기": {
+   "brand": "panasonic",
+   "scope": "bedding",
+   "from": "2026-06-29",
+   "last": "2026-12-24"
+  }
+ },
+ "days": {
+  "2026-06-29": {
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 2
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-06-30": {
+   "airbona": {
+    "all": 5,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 2
+   },
+   "everybot": {
+    "bedding": 5
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-07-01": {
+   "shark": {
+    "all": 1
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 3
+   },
+   "homeart": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "everybot": {
+    "bedding": 5
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-07-02": {
+   "shark": {
+    "all": 2
+   },
+   "airbona": {
+    "all": 1
+   },
+   "homeart": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-07-03": {
+   "airbona": {
+    "all": 7,
+    "steamcleaner": 1
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 6
+   }
+  },
+  "2026-07-04": {
+   "airbona": {
+    "all": 6,
+    "steamcleaner": 3
+   },
+   "atocare": {
+    "all": 1,
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-07-05": {
+   "airbona": {
+    "all": 5,
+    "steamcleaner": 2
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-07-06": {
+   "airbona": {
+    "all": 5,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-07-07": {
+   "shark": {
+    "all": 1
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 7,
+    "steamcleaner": 2
+   },
+   "atocare": {
+    "all": 3,
+    "bedding": 3
+   },
+   "everybot": {
+    "bedding": 4
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-07-08": {
+   "shark": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-07-09": {
+   "shark": {
+    "all": 1
+   },
+   "karcher": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "airbona": {
+    "all": 5,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "everybot": {
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-07-10": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 1
+   },
+   "homeart": {
+    "all": 1,
+    "steamcleaner": 1
+   }
+  },
+  "2026-07-11": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-07-12": {
+   "airbona": {
+    "all": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-07-13": {
+   "karcher": {
+    "all": 1
+   },
+   "airbona": {
+    "all": 1
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-07-14": {
+   "karcher": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 2
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-07-15": {
+   "shark": {
+    "all": 1
+   },
+   "bissell": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 6,
+    "steamcleaner": 1
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-07-16": {
+   "homeart": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 4
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-07-17": {
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 2
+   },
+   "bomann": {
+    "all": 7,
+    "steamiron": 2
+   },
+   "karcher": {
+    "all": 9,
+    "steamcleaner": 8
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-07-18": {
+   "shark": {
+    "all": 1
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "bomann": {
+    "all": 1
+   },
+   "karcher": {
+    "all": 8,
+    "steamcleaner": 5
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-07-19": {
+   "karcher": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 2
+   },
+   "bomann": {
+    "all": 3,
+    "steamiron": 1
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-07-20": {
+   "shark": {
+    "all": 2
+   },
+   "airbona": {
+    "all": 9,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 2
+   },
+   "bomann": {
+    "all": 9,
+    "steamiron": 1
+   },
+   "karcher": {
+    "all": 10,
+    "steamcleaner": 9
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-07-21": {
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 1
+   },
+   "homeart": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "atocare": {
+    "all": 1,
+    "bedding": 1
+   },
+   "bomann": {
+    "all": 4,
+    "steamiron": 2
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-07-22": {
+   "shark": {
+    "all": 2
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "bomann": {
+    "all": 5,
+    "steamiron": 1
+   },
+   "karcher": {
+    "all": 8,
+    "steamcleaner": 7
+   }
+  },
+  "2026-07-23": {
+   "shark": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 1
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 2
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-07-24": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "bomann": {
+    "all": 9
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-07-25": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "bomann": {
+    "all": 3
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-07-26": {
+   "bissell": {
+    "all": 1
+   },
+   "airbona": {
+    "all": 7,
+    "steamcleaner": 2
+   },
+   "bomann": {
+    "all": 5,
+    "steamiron": 1
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-07-27": {
+   "airbona": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 4
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-07-28": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 6
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 4
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-07-29": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 18,
+    "steamiron": 2
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-07-30": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "bomann": {
+    "all": 9,
+    "steamiron": 1
+   },
+   "karcher": {
+    "all": 6,
+    "steamcleaner": 5
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-07-31": {
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "bomann": {
+    "all": 5,
+    "steamiron": 1
+   },
+   "karcher": {
+    "all": 9,
+    "steamcleaner": 6
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-08-01": {
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 6
+   },
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 6
+   },
+   "everybot": {
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-08-02": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "bomann": {
+    "all": 3
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-08-03": {
+   "shark": {
+    "all": 1
+   },
+   "bissell": {
+    "all": 1
+   },
+   "airbona": {
+    "all": 2
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 5
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 2
+   }
+  },
+  "2026-08-04": {
+   "shark": {
+    "all": 2
+   },
+   "karcher": {
+    "all": 10,
+    "steamcleaner": 6
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "bomann": {
+    "all": 6
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-08-05": {
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "bomann": {
+    "all": 4
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 3
+   }
+  },
+  "2026-08-06": {
+   "shark": {
+    "all": 1
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 5
+   },
+   "bomann": {
+    "all": 7
+   },
+   "karcher": {
+    "all": 6,
+    "steamcleaner": 5
+   },
+   "everybot": {
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-08-07": {
+   "shark": {
+    "all": 1
+   },
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 1
+   },
+   "bomann": {
+    "all": 11,
+    "steamiron": 1
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-08-08": {
+   "shark": {
+    "all": 1
+   },
+   "airbona": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 5,
+    "steamiron": 1
+   },
+   "karcher": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "everybot": {
+    "bedding": 1
+   }
+  },
+  "2026-08-09": {
+   "airbona": {
+    "all": 2
+   },
+   "bomann": {
+    "all": 5
+   },
+   "karcher": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-08-10": {
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 6,
+    "steamiron": 1
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-08-11": {
+   "shark": {
+    "all": 1
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "bomann": {
+    "all": 4
+   },
+   "karcher": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-08-12": {
+   "shark": {
+    "all": 1
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 6,
+    "steamcleaner": 2
+   },
+   "bomann": {
+    "all": 7,
+    "steamiron": 1
+   },
+   "karcher": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "everybot": {
+    "bedding": 4
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-08-13": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 1
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-08-14": {
+   "airbona": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 8,
+    "steamiron": 2
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-08-15": {
+   "shark": {
+    "all": 3
+   },
+   "karcher": {
+    "all": 8,
+    "steamcleaner": 8
+   },
+   "airbona": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 8
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-08-16": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 7
+   },
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-08-17": {
+   "airbona": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "bomann": {
+    "all": 4
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-08-18": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 2
+   },
+   "bomann": {
+    "all": 3
+   },
+   "karcher": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-08-19": {
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 2
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 6
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-08-20": {
+   "shark": {
+    "all": 1
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "raycop": {
+    "all": 1,
+    "bedding": 1
+   },
+   "bomann": {
+    "all": 8,
+    "steamiron": 1
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-08-21": {
+   "shark": {
+    "all": 1
+   },
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 2
+   },
+   "bomann": {
+    "all": 8,
+    "steamiron": 1
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 4
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-08-22": {
+   "shark": {
+    "all": 1
+   },
+   "karcher": {
+    "all": 6,
+    "steamcleaner": 5
+   },
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 1
+   },
+   "bomann": {
+    "all": 2,
+    "steamiron": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-08-23": {
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "bomann": {
+    "all": 5
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-08-24": {
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 1
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "bomann": {
+    "all": 5,
+    "steamiron": 1
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-08-25": {
+   "shark": {
+    "all": 1
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 2
+   },
+   "blackdecker": {
+    "all": 8
+   },
+   "bomann": {
+    "all": 6
+   },
+   "karcher": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-08-26": {
+   "homeart": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "bomann": {
+    "all": 5
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-08-27": {
+   "karcher": {
+    "all": 10,
+    "steamcleaner": 8
+   },
+   "airbona": {
+    "all": 14,
+    "steamcleaner": 11
+   },
+   "homeart": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 6
+   },
+   "bomann": {
+    "all": 4,
+    "steamiron": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-08-28": {
+   "shark": {
+    "all": 1
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "bomann": {
+    "all": 3
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-08-29": {
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 6
+   },
+   "bomann": {
+    "all": 2
+   },
+   "karcher": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "panasonic": {
+    "bedding": 6
+   }
+  },
+  "2026-08-30": {
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "airbona": {
+    "all": 3
+   },
+   "blackdecker": {
+    "all": 8
+   },
+   "bomann": {
+    "all": 8,
+    "steamiron": 1
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-08-31": {
+   "shark": {
+    "all": 6,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 5,
+    "steamcleaner": 3
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "bomann": {
+    "all": 1
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 4
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "everybot": {
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-09-01": {
+   "airbona": {
+    "all": 1
+   },
+   "homeart": {
+    "all": 10,
+    "steamcleaner": 10
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "bomann": {
+    "all": 4
+   },
+   "shark": {
+    "all": 7,
+    "steamcleaner": 5
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-09-02": {
+   "shark": {
+    "all": 15,
+    "steamcleaner": 7
+   },
+   "bissell": {
+    "all": 1
+   },
+   "airbona": {
+    "all": 7,
+    "steamcleaner": 5
+   },
+   "blackdecker": {
+    "all": 8
+   },
+   "bomann": {
+    "all": 4
+   },
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 6
+   },
+   "homeart": {
+    "all": 9,
+    "steamcleaner": 9
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-09-03": {
+   "shark": {
+    "all": 15,
+    "steamcleaner": 11
+   },
+   "bissell": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "airbona": {
+    "all": 6,
+    "steamcleaner": 4
+   },
+   "homeart": {
+    "all": 12,
+    "steamcleaner": 12
+   },
+   "blackdecker": {
+    "all": 10
+   },
+   "bomann": {
+    "all": 2
+   },
+   "karcher": {
+    "all": 9,
+    "steamcleaner": 8
+   },
+   "panasonic": {
+    "bedding": 6
+   }
+  },
+  "2026-09-04": {
+   "shark": {
+    "all": 12,
+    "steamcleaner": 8
+   },
+   "airbona": {
+    "all": 4,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 8
+   },
+   "bomann": {
+    "all": 4
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 11,
+    "steamcleaner": 11
+   },
+   "raycop": {
+    "all": 3,
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-09-05": {
+   "shark": {
+    "all": 5,
+    "steamcleaner": 3
+   },
+   "airbona": {
+    "all": 2
+   },
+   "homeart": {
+    "all": 8,
+    "steamcleaner": 8
+   },
+   "blackdecker": {
+    "all": 8
+   },
+   "bomann": {
+    "all": 2
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "raycop": {
+    "all": 3,
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-09-06": {
+   "shark": {
+    "all": 5,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 6,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "bomann": {
+    "all": 1
+   },
+   "karcher": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "raycop": {
+    "all": 5,
+    "bedding": 4
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-09-07": {
+   "shark": {
+    "all": 5,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 4,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 3
+   },
+   "raycop": {
+    "all": 8,
+    "bedding": 7
+   },
+   "bomann": {
+    "all": 1
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 6
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-09-08": {
+   "shark": {
+    "all": 7,
+    "steamcleaner": 5
+   },
+   "bissell": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "airbona": {
+    "all": 5,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 8
+   },
+   "raycop": {
+    "all": 6,
+    "bedding": 4
+   },
+   "bomann": {
+    "all": 4
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 4
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 6
+   },
+   "everybot": {
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 6
+   }
+  },
+  "2026-09-09": {
+   "shark": {
+    "all": 12,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "raycop": {
+    "all": 9,
+    "bedding": 9
+   },
+   "bomann": {
+    "all": 2
+   },
+   "karcher": {
+    "all": 8,
+    "steamcleaner": 6
+   },
+   "homeart": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "everybot": {
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-09-10": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 8
+   },
+   "raycop": {
+    "all": 7,
+    "bedding": 6
+   },
+   "bomann": {
+    "all": 8
+   },
+   "shark": {
+    "all": 12,
+    "steamcleaner": 5
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-09-11": {
+   "shark": {
+    "all": 7,
+    "steamcleaner": 3
+   },
+   "airbona": {
+    "all": 5,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "raycop": {
+    "all": 11,
+    "bedding": 8
+   },
+   "bomann": {
+    "all": 4,
+    "steamiron": 1
+   },
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 5
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-09-12": {
+   "blackdecker": {
+    "all": 7
+   },
+   "raycop": {
+    "all": 10,
+    "bedding": 7
+   },
+   "bomann": {
+    "all": 8,
+    "steamiron": 1
+   },
+   "shark": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 6
+   }
+  },
+  "2026-09-13": {
+   "shark": {
+    "all": 8,
+    "steamcleaner": 5
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 6
+   },
+   "raycop": {
+    "all": 5,
+    "bedding": 4
+   },
+   "bomann": {
+    "all": 6
+   },
+   "karcher": {
+    "all": 6,
+    "steamcleaner": 4
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 6
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-09-14": {
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 7
+   },
+   "raycop": {
+    "all": 10,
+    "bedding": 10
+   },
+   "bomann": {
+    "all": 6
+   },
+   "shark": {
+    "all": 7,
+    "steamcleaner": 4
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-09-15": {
+   "bissell": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "raycop": {
+    "all": 8,
+    "bedding": 8
+   },
+   "bomann": {
+    "all": 12,
+    "steamiron": 1
+   },
+   "shark": {
+    "all": 7,
+    "steamcleaner": 4
+   },
+   "karcher": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 6
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-09-16": {
+   "shark": {
+    "all": 7,
+    "steamcleaner": 6
+   },
+   "bissell": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "raycop": {
+    "all": 5,
+    "bedding": 5
+   },
+   "bomann": {
+    "all": 6
+   },
+   "karcher": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "kleezen": {
+    "steamiron": 9
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-09-17": {
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "raycop": {
+    "all": 11,
+    "bedding": 11
+   },
+   "bomann": {
+    "all": 2
+   },
+   "shark": {
+    "all": 6,
+    "steamcleaner": 2
+   },
+   "karcher": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "kleezen": {
+    "steamiron": 20
+   },
+   "everybot": {
+    "bedding": 5
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-09-18": {
+   "shark": {
+    "all": 23,
+    "steamcleaner": 4
+   },
+   "airbona": {
+    "all": 5,
+    "steamcleaner": 3
+   },
+   "blackdecker": {
+    "all": 37
+   },
+   "raycop": {
+    "all": 5,
+    "bedding": 5
+   },
+   "bomann": {
+    "all": 68,
+    "steamiron": 19
+   },
+   "karcher": {
+    "all": 6,
+    "steamcleaner": 5
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "kleezen": {
+    "steamiron": 27
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-09-19": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "raycop": {
+    "all": 6,
+    "bedding": 6
+   },
+   "bomann": {
+    "all": 6,
+    "steamiron": 4
+   },
+   "shark": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "karcher": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-09-20": {
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "airbona": {
+    "all": 1
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "raycop": {
+    "all": 4,
+    "bedding": 4
+   },
+   "bomann": {
+    "all": 18,
+    "steamiron": 10
+   },
+   "shark": {
+    "all": 5,
+    "steamcleaner": 3
+   },
+   "kleezen": {
+    "steamiron": 7
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-09-21": {
+   "shark": {
+    "all": 5,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 1
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "raycop": {
+    "all": 3,
+    "bedding": 3
+   },
+   "bomann": {
+    "all": 17,
+    "steamiron": 13
+   },
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 6
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "kleezen": {
+    "steamiron": 5
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-09-22": {
+   "shark": {
+    "all": 5,
+    "steamcleaner": 2
+   },
+   "raycop": {
+    "all": 6,
+    "bedding": 6
+   },
+   "bomann": {
+    "all": 15,
+    "steamiron": 15
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-09-23": {
+   "shark": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 1
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "raycop": {
+    "all": 7,
+    "bedding": 7
+   },
+   "bomann": {
+    "all": 10,
+    "steamiron": 8
+   },
+   "kleezen": {
+    "steamiron": 4
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-09-24": {
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "raycop": {
+    "all": 5,
+    "bedding": 5
+   },
+   "bomann": {
+    "all": 11,
+    "steamiron": 9
+   },
+   "shark": {
+    "all": 5,
+    "steamcleaner": 2
+   },
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "kleezen": {
+    "steamiron": 6
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-09-25": {
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "raycop": {
+    "all": 4,
+    "bedding": 4
+   },
+   "bomann": {
+    "all": 13,
+    "steamiron": 9
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "karcher": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "kleezen": {
+    "steamiron": 5
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-09-26": {
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 5
+   },
+   "raycop": {
+    "all": 7,
+    "bedding": 7
+   },
+   "bomann": {
+    "all": 5,
+    "steamiron": 5
+   },
+   "shark": {
+    "all": 8,
+    "steamcleaner": 4
+   },
+   "karcher": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "kleezen": {
+    "steamiron": 9
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-09-27": {
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 6
+   },
+   "raycop": {
+    "all": 5,
+    "bedding": 5
+   },
+   "bomann": {
+    "all": 10,
+    "steamiron": 7
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "kleezen": {
+    "steamiron": 6
+   },
+   "panasonic": {
+    "bedding": 6
+   }
+  },
+  "2026-09-28": {
+   "shark": {
+    "all": 7,
+    "steamcleaner": 4
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "raycop": {
+    "all": 9,
+    "bedding": 8
+   },
+   "bomann": {
+    "all": 20,
+    "steamiron": 16
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "kleezen": {
+    "steamiron": 12
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-09-29": {
+   "shark": {
+    "all": 7,
+    "steamcleaner": 3
+   },
+   "karcher": {
+    "all": 6,
+    "steamcleaner": 6
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 5,
+    "steamcleaner": 3
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "raycop": {
+    "all": 10,
+    "bedding": 10
+   },
+   "bomann": {
+    "all": 26,
+    "steamiron": 18
+   },
+   "homeart": {
+    "all": 9,
+    "steamcleaner": 9
+   },
+   "kleezen": {
+    "steamiron": 19
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-09-30": {
+   "shark": {
+    "all": 6,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 14,
+    "steamcleaner": 13
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "raycop": {
+    "all": 13,
+    "bedding": 13
+   },
+   "bomann": {
+    "all": 30,
+    "steamiron": 19
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "kleezen": {
+    "steamiron": 13
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-10-01": {
+   "shark": {
+    "all": 9,
+    "steamcleaner": 2
+   },
+   "karcher": {
+    "all": 3,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 7
+   },
+   "raycop": {
+    "all": 6,
+    "bedding": 6
+   },
+   "bomann": {
+    "all": 14,
+    "steamiron": 9
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "kleezen": {
+    "steamiron": 20
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-10-02": {
+   "shark": {
+    "all": 16,
+    "steamcleaner": 5
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 3
+   },
+   "raycop": {
+    "all": 7,
+    "bedding": 6
+   },
+   "bomann": {
+    "all": 15,
+    "steamiron": 6
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "kleezen": {
+    "steamiron": 15
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-10-03": {
+   "shark": {
+    "all": 12,
+    "steamcleaner": 6
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 3
+   },
+   "raycop": {
+    "all": 7,
+    "bedding": 6
+   },
+   "bomann": {
+    "all": 13,
+    "steamiron": 11
+   },
+   "karcher": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "kleezen": {
+    "steamiron": 10
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-10-04": {
+   "shark": {
+    "all": 5
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "raycop": {
+    "all": 5,
+    "bedding": 5
+   },
+   "bomann": {
+    "all": 10,
+    "steamiron": 5
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "kleezen": {
+    "steamiron": 21
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-10-05": {
+   "shark": {
+    "all": 5,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 7
+   },
+   "raycop": {
+    "all": 11,
+    "bedding": 10
+   },
+   "bomann": {
+    "all": 16,
+    "steamiron": 12
+   },
+   "karcher": {
+    "all": 3,
+    "steamcleaner": 1
+   },
+   "kleezen": {
+    "steamiron": 15
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 6
+   }
+  },
+  "2026-10-06": {
+   "shark": {
+    "all": 5,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 5
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "raycop": {
+    "all": 8,
+    "bedding": 8
+   },
+   "bomann": {
+    "all": 10,
+    "steamiron": 10
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "kleezen": {
+    "steamiron": 17
+   },
+   "haan": {
+    "all": 10,
+    "steamiron": 1,
+    "steamcleaner": 3,
+    "bedding": 5
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-10-07": {
+   "shark": {
+    "all": 13,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "raycop": {
+    "all": 6,
+    "bedding": 6
+   },
+   "bomann": {
+    "all": 12,
+    "steamiron": 11
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "kleezen": {
+    "steamiron": 9
+   },
+   "haan": {
+    "all": 13,
+    "bedding": 11
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-10-08": {
+   "shark": {
+    "all": 9,
+    "steamcleaner": 3
+   },
+   "karcher": {
+    "all": 6,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "raycop": {
+    "all": 8,
+    "bedding": 8
+   },
+   "bomann": {
+    "all": 7,
+    "steamiron": 5
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "kleezen": {
+    "steamiron": 17
+   },
+   "haan": {
+    "all": 11,
+    "bedding": 11,
+    "steamiron": 1
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-10-09": {
+   "shark": {
+    "all": 10,
+    "steamcleaner": 4
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "atocare": {
+    "all": 1
+   },
+   "raycop": {
+    "all": 2,
+    "bedding": 2
+   },
+   "bomann": {
+    "all": 10,
+    "steamiron": 9
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "haan": {
+    "all": 9,
+    "bedding": 8
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-10-10": {
+   "shark": {
+    "all": 3,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "raycop": {
+    "all": 4,
+    "bedding": 4
+   },
+   "bomann": {
+    "all": 14,
+    "steamiron": 12
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "kleezen": {
+    "steamiron": 15
+   },
+   "haan": {
+    "all": 7,
+    "bedding": 6,
+    "steamcleaner": 1
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-10-11": {
+   "bissell": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "airbona": {
+    "all": 1
+   },
+   "homeart": {
+    "all": 9,
+    "steamcleaner": 8
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "raycop": {
+    "all": 6,
+    "bedding": 5
+   },
+   "bomann": {
+    "all": 14,
+    "steamiron": 12
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 2
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "kleezen": {
+    "steamiron": 14
+   },
+   "haan": {
+    "all": 10,
+    "bedding": 8,
+    "steamcleaner": 2
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-10-12": {
+   "shark": {
+    "all": 8,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "blackdecker": {
+    "all": 18
+   },
+   "raycop": {
+    "all": 3,
+    "bedding": 3
+   },
+   "bomann": {
+    "all": 12,
+    "steamiron": 11
+   },
+   "karcher": {
+    "all": 14,
+    "steamcleaner": 12
+   },
+   "haan": {
+    "all": 23,
+    "steamiron": 15,
+    "bedding": 3,
+    "steamcleaner": 2
+   },
+   "kleezen": {
+    "steamiron": 20
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-10-13": {
+   "haan": {
+    "all": 49,
+    "steamiron": 32,
+    "steamcleaner": 2,
+    "bedding": 14
+   },
+   "shark": {
+    "all": 11,
+    "steamcleaner": 5
+   },
+   "karcher": {
+    "all": 14,
+    "steamcleaner": 13
+   },
+   "homeart": {
+    "all": 14,
+    "steamcleaner": 13
+   },
+   "blackdecker": {
+    "all": 12
+   },
+   "raycop": {
+    "all": 7,
+    "bedding": 7
+   },
+   "bomann": {
+    "all": 28,
+    "steamiron": 22
+   },
+   "kleezen": {
+    "steamiron": 26
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-10-14": {
+   "haan": {
+    "all": 25,
+    "steamcleaner": 3,
+    "steamiron": 13,
+    "bedding": 10
+   },
+   "shark": {
+    "all": 11,
+    "steamcleaner": 2
+   },
+   "karcher": {
+    "all": 14,
+    "steamcleaner": 12
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "airbona": {
+    "all": 1
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 6
+   },
+   "blackdecker": {
+    "all": 7
+   },
+   "raycop": {
+    "all": 6,
+    "bedding": 6
+   },
+   "bomann": {
+    "all": 8,
+    "steamiron": 7
+   },
+   "kleezen": {
+    "steamiron": 17
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 8
+   }
+  },
+  "2026-10-15": {
+   "haan": {
+    "all": 26,
+    "steamiron": 13,
+    "steamcleaner": 3,
+    "bedding": 11
+   },
+   "shark": {
+    "all": 10
+   },
+   "karcher": {
+    "all": 10,
+    "steamcleaner": 4
+   },
+   "bissell": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 8
+   },
+   "raycop": {
+    "all": 7,
+    "bedding": 7
+   },
+   "bomann": {
+    "all": 13,
+    "steamiron": 10
+   },
+   "kleezen": {
+    "steamiron": 18
+   },
+   "everybot": {
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-10-16": {
+   "haan": {
+    "all": 26,
+    "steamiron": 17,
+    "bedding": 8
+   },
+   "karcher": {
+    "all": 14,
+    "steamcleaner": 8
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "raycop": {
+    "all": 4,
+    "bedding": 4
+   },
+   "bomann": {
+    "all": 10,
+    "steamiron": 7
+   },
+   "shark": {
+    "all": 2
+   },
+   "kleezen": {
+    "steamiron": 18
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-10-17": {
+   "haan": {
+    "all": 13,
+    "steamiron": 9,
+    "steamcleaner": 1,
+    "bedding": 3
+   },
+   "karcher": {
+    "all": 9,
+    "steamcleaner": 6
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "blackdecker": {
+    "all": 12
+   },
+   "raycop": {
+    "all": 7,
+    "bedding": 7
+   },
+   "bomann": {
+    "all": 3,
+    "steamiron": 3
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "kleezen": {
+    "steamiron": 15
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-10-18": {
+   "haan": {
+    "all": 17,
+    "steamiron": 11,
+    "bedding": 6
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 8
+   },
+   "raycop": {
+    "all": 8,
+    "bedding": 8
+   },
+   "bomann": {
+    "all": 14,
+    "steamiron": 9
+   },
+   "shark": {
+    "all": 5,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 11,
+    "steamcleaner": 10
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "kleezen": {
+    "steamiron": 16
+   },
+   "everybot": {
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-10-19": {
+   "haan": {
+    "all": 9,
+    "steamiron": 6,
+    "bedding": 4
+   },
+   "karcher": {
+    "all": 8,
+    "steamcleaner": 7
+   },
+   "bissell": {
+    "all": 11,
+    "steamcleaner": 10
+   },
+   "blackdecker": {
+    "all": 19
+   },
+   "atocare": {
+    "all": 7,
+    "bedding": 4
+   },
+   "raycop": {
+    "all": 5,
+    "bedding": 5
+   },
+   "bomann": {
+    "all": 13,
+    "steamiron": 10
+   },
+   "shark": {
+    "all": 8,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "kleezen": {
+    "steamiron": 14
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-10-20": {
+   "haan": {
+    "all": 16,
+    "steamiron": 10,
+    "steamcleaner": 2,
+    "bedding": 6
+   },
+   "karcher": {
+    "all": 15,
+    "steamcleaner": 10
+   },
+   "bissell": {
+    "all": 12,
+    "steamcleaner": 11
+   },
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "atocare": {
+    "all": 8,
+    "bedding": 4
+   },
+   "raycop": {
+    "all": 5,
+    "bedding": 5
+   },
+   "bomann": {
+    "all": 16,
+    "steamiron": 8
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "kleezen": {
+    "steamiron": 10
+   },
+   "tefal": {
+    "steamiron": 4
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-10-21": {
+   "haan": {
+    "all": 16,
+    "steamcleaner": 3,
+    "steamiron": 8,
+    "bedding": 4
+   },
+   "shark": {
+    "all": 6,
+    "steamcleaner": 2
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 14,
+    "steamcleaner": 13
+   },
+   "blackdecker": {
+    "all": 7
+   },
+   "atocare": {
+    "all": 7,
+    "bedding": 6
+   },
+   "raycop": {
+    "all": 4,
+    "bedding": 4
+   },
+   "bomann": {
+    "all": 6,
+    "steamiron": 6
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "kleezen": {
+    "steamiron": 14
+   },
+   "tefal": {
+    "steamiron": 6
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-10-22": {
+   "haan": {
+    "all": 11,
+    "steamiron": 6,
+    "steamcleaner": 2,
+    "bedding": 2
+   },
+   "karcher": {
+    "all": 6,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 11,
+    "steamcleaner": 11
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "atocare": {
+    "all": 6,
+    "bedding": 5
+   },
+   "raycop": {
+    "all": 6,
+    "bedding": 6
+   },
+   "bomann": {
+    "all": 7,
+    "steamiron": 4
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 8,
+    "steamcleaner": 6
+   },
+   "kleezen": {
+    "steamiron": 20
+   },
+   "tefal": {
+    "steamiron": 6
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-10-23": {
+   "haan": {
+    "all": 22,
+    "steamiron": 12,
+    "steamcleaner": 1,
+    "bedding": 8
+   },
+   "shark": {
+    "all": 9,
+    "steamcleaner": 5
+   },
+   "karcher": {
+    "all": 5
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "blackdecker": {
+    "all": 12
+   },
+   "atocare": {
+    "all": 9,
+    "bedding": 2
+   },
+   "raycop": {
+    "all": 4,
+    "bedding": 4
+   },
+   "bomann": {
+    "all": 5,
+    "steamiron": 4
+   },
+   "bissell": {
+    "all": 12,
+    "steamcleaner": 9
+   },
+   "kleezen": {
+    "steamiron": 15
+   },
+   "tefal": {
+    "steamiron": 7
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-10-24": {
+   "haan": {
+    "all": 26,
+    "steamiron": 14,
+    "bedding": 10
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "karcher": {
+    "all": 5,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 15,
+    "steamcleaner": 11
+   },
+   "airbona": {
+    "all": 2
+   },
+   "blackdecker": {
+    "all": 6
+   },
+   "atocare": {
+    "all": 14,
+    "bedding": 6
+   },
+   "raycop": {
+    "all": 1,
+    "bedding": 1
+   },
+   "bomann": {
+    "all": 13,
+    "steamiron": 11
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "kleezen": {
+    "steamiron": 16
+   },
+   "tefal": {
+    "steamiron": 8
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-10-25": {
+   "haan": {
+    "all": 19,
+    "steamiron": 11,
+    "bedding": 7
+   },
+   "shark": {
+    "all": 10,
+    "steamcleaner": 4
+   },
+   "karcher": {
+    "all": 9,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 18,
+    "steamcleaner": 16
+   },
+   "airbona": {
+    "all": 3
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "atocare": {
+    "all": 11,
+    "bedding": 6
+   },
+   "raycop": {
+    "all": 6,
+    "bedding": 6
+   },
+   "bomann": {
+    "all": 5,
+    "steamiron": 5
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "tefal": {
+    "steamiron": 7
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-10-26": {
+   "haan": {
+    "all": 26,
+    "steamiron": 14,
+    "bedding": 9,
+    "steamcleaner": 1
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "karcher": {
+    "all": 12,
+    "steamcleaner": 4
+   },
+   "bissell": {
+    "all": 19,
+    "steamcleaner": 18
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "atocare": {
+    "all": 14,
+    "bedding": 9
+   },
+   "raycop": {
+    "all": 12,
+    "bedding": 12
+   },
+   "bomann": {
+    "all": 9,
+    "steamiron": 7
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "kleezen": {
+    "steamiron": 9
+   },
+   "tefal": {
+    "steamiron": 2
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-10-27": {
+   "haan": {
+    "all": 19,
+    "steamiron": 11,
+    "bedding": 8
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 4
+   },
+   "bissell": {
+    "all": 13,
+    "steamcleaner": 13
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 8,
+    "steamcleaner": 7
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "atocare": {
+    "all": 10,
+    "bedding": 10
+   },
+   "raycop": {
+    "all": 10,
+    "bedding": 10
+   },
+   "bomann": {
+    "all": 12,
+    "steamiron": 11
+   },
+   "kleezen": {
+    "steamiron": 2
+   },
+   "tefal": {
+    "steamiron": 9
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-10-28": {
+   "haan": {
+    "all": 20,
+    "steamiron": 10,
+    "bedding": 9,
+    "steamcleaner": 1
+   },
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 4
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "blackdecker": {
+    "all": 10
+   },
+   "atocare": {
+    "all": 15,
+    "bedding": 11
+   },
+   "raycop": {
+    "all": 8,
+    "bedding": 8
+   },
+   "bomann": {
+    "all": 9,
+    "steamiron": 6
+   },
+   "shark": {
+    "all": 8,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 8,
+    "steamcleaner": 8
+   },
+   "kleezen": {
+    "steamiron": 7
+   },
+   "tefal": {
+    "steamiron": 7
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-10-29": {
+   "haan": {
+    "all": 29,
+    "steamcleaner": 12,
+    "steamiron": 11,
+    "bedding": 7
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 13,
+    "steamcleaner": 9
+   },
+   "airbona": {
+    "all": 1
+   },
+   "blackdecker": {
+    "all": 3
+   },
+   "atocare": {
+    "all": 11,
+    "bedding": 9
+   },
+   "raycop": {
+    "all": 6,
+    "bedding": 6
+   },
+   "bomann": {
+    "all": 11,
+    "steamiron": 9
+   },
+   "shark": {
+    "all": 11,
+    "steamcleaner": 5
+   },
+   "homeart": {
+    "all": 8,
+    "steamcleaner": 8
+   },
+   "kleezen": {
+    "steamiron": 6
+   },
+   "tefal": {
+    "steamiron": 2
+   },
+   "everybot": {
+    "bedding": 2
+   }
+  },
+  "2026-10-30": {
+   "haan": {
+    "all": 32,
+    "steamiron": 10,
+    "bedding": 6,
+    "steamcleaner": 16
+   },
+   "shark": {
+    "all": 10,
+    "steamcleaner": 3
+   },
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 3
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 5
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "atocare": {
+    "all": 16,
+    "bedding": 9
+   },
+   "raycop": {
+    "all": 13,
+    "bedding": 13
+   },
+   "bomann": {
+    "all": 13,
+    "steamiron": 9
+   },
+   "bissell": {
+    "all": 8,
+    "steamcleaner": 5
+   },
+   "kleezen": {
+    "steamiron": 14
+   },
+   "tefal": {
+    "steamiron": 6
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-10-31": {
+   "haan": {
+    "all": 39,
+    "steamiron": 20,
+    "steamcleaner": 11,
+    "bedding": 8
+   },
+   "karcher": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 9,
+    "steamcleaner": 9
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "atocare": {
+    "all": 9,
+    "bedding": 4
+   },
+   "raycop": {
+    "all": 11,
+    "bedding": 11
+   },
+   "bomann": {
+    "all": 15,
+    "steamiron": 12
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 2
+   },
+   "kleezen": {
+    "steamiron": 7
+   },
+   "tefal": {
+    "steamiron": 6
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-11-01": {
+   "haan": {
+    "all": 21,
+    "steamiron": 10,
+    "steamcleaner": 7,
+    "bedding": 6
+   },
+   "karcher": {
+    "all": 11,
+    "steamcleaner": 4
+   },
+   "bissell": {
+    "all": 12,
+    "steamcleaner": 9
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "atocare": {
+    "all": 12,
+    "bedding": 12
+   },
+   "raycop": {
+    "all": 11,
+    "bedding": 11
+   },
+   "bomann": {
+    "all": 8,
+    "steamiron": 8
+   },
+   "shark": {
+    "all": 7,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "tefal": {
+    "steamiron": 7
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-11-02": {
+   "haan": {
+    "all": 11,
+    "steamiron": 7,
+    "steamcleaner": 2,
+    "bedding": 3
+   },
+   "shark": {
+    "all": 7
+   },
+   "karcher": {
+    "all": 8,
+    "steamcleaner": 4
+   },
+   "bissell": {
+    "all": 7,
+    "steamcleaner": 6
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "atocare": {
+    "all": 8,
+    "bedding": 6
+   },
+   "raycop": {
+    "all": 10,
+    "bedding": 10
+   },
+   "bomann": {
+    "all": 12,
+    "steamiron": 11
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "kleezen": {
+    "steamiron": 5
+   },
+   "tefal": {
+    "steamiron": 7
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-11-03": {
+   "haan": {
+    "all": 22,
+    "steamiron": 7,
+    "steamcleaner": 9,
+    "bedding": 5
+   },
+   "shark": {
+    "all": 10,
+    "steamcleaner": 4
+   },
+   "karcher": {
+    "all": 5
+   },
+   "bissell": {
+    "all": 24,
+    "steamcleaner": 9
+   },
+   "atocare": {
+    "all": 11,
+    "bedding": 9
+   },
+   "raycop": {
+    "all": 9,
+    "bedding": 9
+   },
+   "bomann": {
+    "all": 6,
+    "steamiron": 6
+   },
+   "homeart": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "kleezen": {
+    "steamiron": 7
+   },
+   "tefal": {
+    "steamiron": 3
+   },
+   "everybot": {
+    "bedding": 1
+   }
+  },
+  "2026-11-04": {
+   "haan": {
+    "all": 25,
+    "steamiron": 6,
+    "steamcleaner": 9,
+    "bedding": 14
+   },
+   "karcher": {
+    "all": 19,
+    "steamcleaner": 6
+   },
+   "bissell": {
+    "all": 17,
+    "steamcleaner": 14
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 7
+   },
+   "atocare": {
+    "all": 13,
+    "bedding": 7
+   },
+   "raycop": {
+    "all": 9,
+    "bedding": 9
+   },
+   "bomann": {
+    "all": 23,
+    "steamiron": 21
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "kleezen": {
+    "steamiron": 10
+   },
+   "tefal": {
+    "steamiron": 6
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-11-05": {
+   "haan": {
+    "all": 27,
+    "steamiron": 7,
+    "steamcleaner": 10,
+    "bedding": 9
+   },
+   "shark": {
+    "all": 6,
+    "steamcleaner": 3
+   },
+   "karcher": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 17,
+    "steamcleaner": 14
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "atocare": {
+    "all": 9,
+    "bedding": 5
+   },
+   "raycop": {
+    "all": 10,
+    "bedding": 10
+   },
+   "bomann": {
+    "all": 11,
+    "steamiron": 8
+   },
+   "kleezen": {
+    "steamiron": 3
+   },
+   "tefal": {
+    "steamiron": 3
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-11-06": {
+   "haan": {
+    "all": 29,
+    "steamiron": 8,
+    "steamcleaner": 14,
+    "bedding": 8
+   },
+   "karcher": {
+    "all": 9,
+    "steamcleaner": 5
+   },
+   "bissell": {
+    "all": 13,
+    "steamcleaner": 12
+   },
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 3
+   },
+   "atocare": {
+    "all": 6,
+    "bedding": 5
+   },
+   "raycop": {
+    "all": 7,
+    "bedding": 7
+   },
+   "bomann": {
+    "all": 13,
+    "steamiron": 11
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 6
+   },
+   "kleezen": {
+    "steamiron": 12
+   },
+   "tefal": {
+    "steamiron": 3
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-11-07": {
+   "haan": {
+    "all": 18,
+    "steamiron": 7,
+    "steamcleaner": 9,
+    "bedding": 3
+   },
+   "karcher": {
+    "all": 1
+   },
+   "bissell": {
+    "all": 12,
+    "steamcleaner": 10
+   },
+   "airbona": {
+    "all": 1
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "atocare": {
+    "all": 5,
+    "bedding": 4
+   },
+   "raycop": {
+    "all": 9,
+    "bedding": 9
+   },
+   "bomann": {
+    "all": 17,
+    "steamiron": 15
+   },
+   "shark": {
+    "all": 12,
+    "steamcleaner": 4
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "tefal": {
+    "steamiron": 5
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-11-08": {
+   "haan": {
+    "all": 35,
+    "steamiron": 10,
+    "steamcleaner": 15,
+    "bedding": 9
+   },
+   "shark": {
+    "all": 8,
+    "steamcleaner": 4
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 23,
+    "steamcleaner": 19
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 6
+   },
+   "atocare": {
+    "all": 9,
+    "bedding": 4
+   },
+   "raycop": {
+    "all": 8,
+    "bedding": 8
+   },
+   "bomann": {
+    "all": 6,
+    "steamiron": 5
+   },
+   "kleezen": {
+    "steamiron": 7
+   },
+   "tefal": {
+    "steamiron": 15
+   }
+  },
+  "2026-11-09": {
+   "haan": {
+    "all": 33,
+    "steamiron": 14,
+    "steamcleaner": 12,
+    "bedding": 8
+   },
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 20,
+    "steamcleaner": 15
+   },
+   "airbona": {
+    "all": 1
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "atocare": {
+    "all": 5,
+    "bedding": 5
+   },
+   "raycop": {
+    "all": 3,
+    "bedding": 3
+   },
+   "bomann": {
+    "all": 15,
+    "steamiron": 12
+   },
+   "shark": {
+    "all": 7,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "kleezen": {
+    "steamiron": 12
+   },
+   "tefal": {
+    "steamiron": 18
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-11-10": {
+   "haan": {
+    "all": 40,
+    "steamiron": 15,
+    "steamcleaner": 13,
+    "bedding": 12
+   },
+   "karcher": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 14,
+    "steamcleaner": 10
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "atocare": {
+    "all": 7,
+    "bedding": 3
+   },
+   "raycop": {
+    "all": 13,
+    "bedding": 13
+   },
+   "bomann": {
+    "all": 15,
+    "steamiron": 15
+   },
+   "shark": {
+    "all": 4
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "kleezen": {
+    "steamiron": 19
+   },
+   "tefal": {
+    "steamiron": 14
+   },
+   "everybot": {
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-11-11": {
+   "haan": {
+    "all": 29,
+    "steamiron": 8,
+    "steamcleaner": 16,
+    "bedding": 5
+   },
+   "shark": {
+    "all": 5,
+    "steamcleaner": 3
+   },
+   "karcher": {
+    "all": 11,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 19,
+    "steamcleaner": 12
+   },
+   "airbona": {
+    "all": 1
+   },
+   "blackdecker": {
+    "all": 3
+   },
+   "atocare": {
+    "all": 4,
+    "bedding": 3
+   },
+   "raycop": {
+    "all": 8,
+    "bedding": 8
+   },
+   "bomann": {
+    "all": 16,
+    "steamiron": 15
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "kleezen": {
+    "steamiron": 10
+   },
+   "tefal": {
+    "steamiron": 21
+   }
+  },
+  "2026-11-12": {
+   "haan": {
+    "all": 27,
+    "steamiron": 10,
+    "steamcleaner": 8,
+    "bedding": 7
+   },
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 20,
+    "steamcleaner": 10
+   },
+   "blackdecker": {
+    "all": 3
+   },
+   "atocare": {
+    "all": 11,
+    "bedding": 10
+   },
+   "raycop": {
+    "all": 29,
+    "bedding": 29
+   },
+   "bomann": {
+    "all": 14,
+    "steamiron": 9
+   },
+   "shark": {
+    "all": 10,
+    "steamcleaner": 4
+   },
+   "homeart": {
+    "all": 8,
+    "steamcleaner": 7
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "tefal": {
+    "steamiron": 6
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-11-13": {
+   "haan": {
+    "all": 37,
+    "steamiron": 18,
+    "steamcleaner": 11,
+    "bedding": 9
+   },
+   "karcher": {
+    "all": 9,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 20,
+    "steamcleaner": 9
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 7
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "atocare": {
+    "all": 12,
+    "bedding": 9
+   },
+   "raycop": {
+    "all": 12,
+    "bedding": 12
+   },
+   "bomann": {
+    "all": 9,
+    "steamiron": 8
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 2
+   },
+   "kleezen": {
+    "steamiron": 10
+   },
+   "tefal": {
+    "steamiron": 21
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-11-14": {
+   "haan": {
+    "all": 23,
+    "steamiron": 9,
+    "steamcleaner": 7,
+    "bedding": 7
+   },
+   "karcher": {
+    "all": 8,
+    "steamcleaner": 5
+   },
+   "bissell": {
+    "all": 13,
+    "steamcleaner": 11
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "atocare": {
+    "all": 6,
+    "bedding": 3
+   },
+   "raycop": {
+    "all": 11,
+    "bedding": 11
+   },
+   "bomann": {
+    "all": 12,
+    "steamiron": 8
+   },
+   "shark": {
+    "all": 7,
+    "steamcleaner": 4
+   },
+   "homeart": {
+    "all": 9,
+    "steamcleaner": 9
+   },
+   "philips": {
+    "steamiron": 10
+   },
+   "kleezen": {
+    "steamiron": 4
+   },
+   "tefal": {
+    "steamiron": 11
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-11-15": {
+   "haan": {
+    "all": 35,
+    "steamiron": 12,
+    "bedding": 9,
+    "steamcleaner": 13
+   },
+   "shark": {
+    "all": 12,
+    "steamcleaner": 6
+   },
+   "karcher": {
+    "all": 9,
+    "steamcleaner": 5
+   },
+   "bissell": {
+    "all": 21,
+    "steamcleaner": 13
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "blackdecker": {
+    "all": 3
+   },
+   "atocare": {
+    "all": 9,
+    "bedding": 6
+   },
+   "raycop": {
+    "all": 14,
+    "bedding": 13
+   },
+   "bomann": {
+    "all": 8,
+    "steamiron": 6
+   },
+   "homeart": {
+    "all": 16,
+    "steamcleaner": 16
+   },
+   "philips": {
+    "steamiron": 19
+   },
+   "kleezen": {
+    "steamiron": 7
+   },
+   "tefal": {
+    "steamiron": 8
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-11-16": {
+   "haan": {
+    "all": 19,
+    "steamiron": 7,
+    "steamcleaner": 8,
+    "bedding": 3
+   },
+   "shark": {
+    "all": 10,
+    "steamcleaner": 5
+   },
+   "karcher": {
+    "all": 9,
+    "steamcleaner": 5
+   },
+   "bissell": {
+    "all": 21,
+    "steamcleaner": 13
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 6
+   },
+   "blackdecker": {
+    "all": 12
+   },
+   "atocare": {
+    "all": 13,
+    "bedding": 9
+   },
+   "raycop": {
+    "all": 11,
+    "bedding": 11
+   },
+   "bomann": {
+    "all": 15,
+    "steamiron": 12
+   },
+   "philips": {
+    "steamiron": 16
+   },
+   "kleezen": {
+    "steamiron": 5
+   },
+   "tefal": {
+    "steamiron": 16
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-11-17": {
+   "haan": {
+    "all": 36,
+    "steamiron": 11,
+    "steamcleaner": 14,
+    "bedding": 7
+   },
+   "shark": {
+    "all": 10,
+    "steamcleaner": 2
+   },
+   "karcher": {
+    "all": 9,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 19,
+    "steamcleaner": 16
+   },
+   "blackdecker": {
+    "all": 12
+   },
+   "atocare": {
+    "all": 8,
+    "bedding": 2
+   },
+   "raycop": {
+    "all": 8,
+    "bedding": 7
+   },
+   "bomann": {
+    "all": 8,
+    "steamiron": 5
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "philips": {
+    "steamiron": 28
+   },
+   "kleezen": {
+    "steamiron": 6
+   },
+   "tefal": {
+    "steamiron": 16
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-11-18": {
+   "haan": {
+    "all": 37,
+    "steamiron": 17,
+    "steamcleaner": 8,
+    "bedding": 10
+   },
+   "karcher": {
+    "all": 14,
+    "steamcleaner": 6
+   },
+   "bissell": {
+    "all": 15,
+    "steamcleaner": 10
+   },
+   "blackdecker": {
+    "all": 8
+   },
+   "atocare": {
+    "all": 11,
+    "bedding": 7
+   },
+   "raycop": {
+    "all": 14,
+    "bedding": 14
+   },
+   "bomann": {
+    "all": 23,
+    "steamiron": 18
+   },
+   "shark": {
+    "all": 11,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "philips": {
+    "steamiron": 27
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "tefal": {
+    "steamiron": 13
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-11-19": {
+   "haan": {
+    "all": 90,
+    "steamiron": 38,
+    "steamcleaner": 28,
+    "bedding": 23
+   },
+   "shark": {
+    "all": 15,
+    "steamcleaner": 5
+   },
+   "karcher": {
+    "all": 8,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 8,
+    "steamcleaner": 6
+   },
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "atocare": {
+    "all": 26,
+    "bedding": 17
+   },
+   "raycop": {
+    "all": 10,
+    "bedding": 10
+   },
+   "bomann": {
+    "all": 26,
+    "steamiron": 24
+   },
+   "philips": {
+    "steamiron": 30
+   },
+   "kleezen": {
+    "steamiron": 26
+   },
+   "tefal": {
+    "steamiron": 11
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-11-20": {
+   "haan": {
+    "all": 24,
+    "steamiron": 7,
+    "bedding": 9,
+    "steamcleaner": 7
+   },
+   "shark": {
+    "all": 10,
+    "steamcleaner": 3
+   },
+   "karcher": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 17,
+    "steamcleaner": 12
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 5
+   },
+   "blackdecker": {
+    "all": 6
+   },
+   "atocare": {
+    "all": 15,
+    "bedding": 8
+   },
+   "raycop": {
+    "all": 12,
+    "bedding": 11
+   },
+   "bomann": {
+    "all": 7,
+    "steamiron": 5
+   },
+   "philips": {
+    "steamiron": 19
+   },
+   "kleezen": {
+    "steamiron": 2
+   },
+   "tefal": {
+    "steamiron": 12
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-11-21": {
+   "haan": {
+    "all": 33,
+    "steamiron": 14,
+    "steamcleaner": 11,
+    "bedding": 9
+   },
+   "shark": {
+    "all": 9,
+    "steamcleaner": 5
+   },
+   "karcher": {
+    "all": 8,
+    "steamcleaner": 6
+   },
+   "bissell": {
+    "all": 13,
+    "steamcleaner": 12
+   },
+   "blackdecker": {
+    "all": 11
+   },
+   "atocare": {
+    "all": 8,
+    "bedding": 6
+   },
+   "raycop": {
+    "all": 5,
+    "bedding": 4
+   },
+   "bomann": {
+    "all": 10,
+    "steamiron": 7
+   },
+   "philips": {
+    "steamiron": 24
+   },
+   "kleezen": {
+    "steamiron": 5
+   },
+   "tefal": {
+    "steamiron": 8
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-11-22": {
+   "haan": {
+    "all": 31,
+    "steamiron": 11,
+    "steamcleaner": 12,
+    "bedding": 7
+   },
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 17,
+    "steamcleaner": 9
+   },
+   "blackdecker": {
+    "all": 8
+   },
+   "atocare": {
+    "all": 7,
+    "bedding": 4
+   },
+   "raycop": {
+    "all": 4,
+    "bedding": 4
+   },
+   "bomann": {
+    "all": 8,
+    "steamiron": 7
+   },
+   "shark": {
+    "all": 9,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "philips": {
+    "steamiron": 18
+   },
+   "kleezen": {
+    "steamiron": 1
+   },
+   "tefal": {
+    "steamiron": 14
+   },
+   "panasonic": {
+    "bedding": 1
+   }
+  },
+  "2026-11-23": {
+   "haan": {
+    "all": 56,
+    "steamiron": 13,
+    "bedding": 27,
+    "steamcleaner": 18
+   },
+   "shark": {
+    "all": 6,
+    "steamcleaner": 1
+   },
+   "karcher": {
+    "all": 19,
+    "steamcleaner": 7
+   },
+   "bissell": {
+    "all": 22,
+    "steamcleaner": 16
+   },
+   "airbona": {
+    "all": 2
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 6
+   },
+   "atocare": {
+    "all": 14,
+    "bedding": 11
+   },
+   "raycop": {
+    "all": 20,
+    "bedding": 20
+   },
+   "bomann": {
+    "all": 20,
+    "steamiron": 16
+   },
+   "philips": {
+    "steamiron": 19
+   },
+   "kleezen": {
+    "steamiron": 6
+   },
+   "tefal": {
+    "steamiron": 12
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-11-24": {
+   "haan": {
+    "all": 36,
+    "steamiron": 13,
+    "bedding": 11,
+    "steamcleaner": 15
+   },
+   "karcher": {
+    "all": 21,
+    "steamcleaner": 7
+   },
+   "bissell": {
+    "all": 16,
+    "steamcleaner": 11
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 5
+   },
+   "blackdecker": {
+    "all": 10
+   },
+   "atocare": {
+    "all": 16,
+    "bedding": 13
+   },
+   "raycop": {
+    "all": 16,
+    "bedding": 16
+   },
+   "bomann": {
+    "all": 9,
+    "steamiron": 3
+   },
+   "shark": {
+    "all": 8,
+    "steamcleaner": 4
+   },
+   "philips": {
+    "steamiron": 22
+   },
+   "kleezen": {
+    "steamiron": 4
+   },
+   "tefal": {
+    "steamiron": 14
+   },
+   "everybot": {
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 6
+   }
+  },
+  "2026-11-25": {
+   "haan": {
+    "all": 45,
+    "steamiron": 16,
+    "steamcleaner": 15,
+    "bedding": 12
+   },
+   "shark": {
+    "all": 8,
+    "steamcleaner": 4
+   },
+   "karcher": {
+    "all": 10,
+    "steamcleaner": 6
+   },
+   "bissell": {
+    "all": 26,
+    "steamcleaner": 19
+   },
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "atocare": {
+    "all": 12,
+    "bedding": 7
+   },
+   "raycop": {
+    "all": 17,
+    "bedding": 17
+   },
+   "bomann": {
+    "all": 14,
+    "steamiron": 8
+   },
+   "philips": {
+    "steamiron": 20
+   },
+   "kleezen": {
+    "steamiron": 9
+   },
+   "tefal": {
+    "steamiron": 18
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-11-26": {
+   "haan": {
+    "all": 41,
+    "steamiron": 19,
+    "steamcleaner": 12,
+    "bedding": 10
+   },
+   "shark": {
+    "all": 6,
+    "steamcleaner": 4
+   },
+   "karcher": {
+    "all": 12,
+    "steamcleaner": 5
+   },
+   "bissell": {
+    "all": 20,
+    "steamcleaner": 15
+   },
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 8,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "atocare": {
+    "all": 3,
+    "bedding": 2
+   },
+   "raycop": {
+    "all": 14,
+    "bedding": 14
+   },
+   "bomann": {
+    "all": 15,
+    "steamiron": 10
+   },
+   "philips": {
+    "steamiron": 22
+   },
+   "kleezen": {
+    "steamiron": 7
+   },
+   "tefal": {
+    "steamiron": 19
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-11-27": {
+   "haan": {
+    "all": 44,
+    "steamiron": 21,
+    "steamcleaner": 15,
+    "bedding": 5
+   },
+   "shark": {
+    "all": 7,
+    "steamcleaner": 4
+   },
+   "karcher": {
+    "all": 10,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 22,
+    "steamcleaner": 13
+   },
+   "airbona": {
+    "all": 1
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 6
+   },
+   "blackdecker": {
+    "all": 7
+   },
+   "atocare": {
+    "all": 11,
+    "bedding": 9
+   },
+   "raycop": {
+    "all": 14,
+    "bedding": 13
+   },
+   "bomann": {
+    "all": 24,
+    "steamiron": 18
+   },
+   "philips": {
+    "steamiron": 21
+   },
+   "kleezen": {
+    "steamiron": 3
+   },
+   "tefal": {
+    "steamiron": 13
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-11-28": {
+   "haan": {
+    "all": 47,
+    "steamiron": 18,
+    "steamcleaner": 16,
+    "bedding": 11
+   },
+   "karcher": {
+    "all": 14,
+    "steamcleaner": 7
+   },
+   "bissell": {
+    "all": 17,
+    "steamcleaner": 13
+   },
+   "airbona": {
+    "all": 1
+   },
+   "homeart": {
+    "all": 8,
+    "steamcleaner": 7
+   },
+   "blackdecker": {
+    "all": 9
+   },
+   "atocare": {
+    "all": 11,
+    "bedding": 8
+   },
+   "raycop": {
+    "all": 8,
+    "bedding": 8
+   },
+   "bomann": {
+    "all": 9,
+    "steamiron": 7
+   },
+   "shark": {
+    "all": 6,
+    "steamcleaner": 5
+   },
+   "philips": {
+    "steamiron": 29
+   },
+   "kleezen": {
+    "steamiron": 4
+   },
+   "tefal": {
+    "steamiron": 17
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-11-29": {
+   "haan": {
+    "all": 22,
+    "steamiron": 9,
+    "steamcleaner": 11,
+    "bedding": 3
+   },
+   "shark": {
+    "all": 7,
+    "steamcleaner": 3
+   },
+   "karcher": {
+    "all": 8,
+    "steamcleaner": 4
+   },
+   "bissell": {
+    "all": 19,
+    "steamcleaner": 12
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "atocare": {
+    "all": 6,
+    "bedding": 4
+   },
+   "raycop": {
+    "all": 12,
+    "bedding": 12
+   },
+   "bomann": {
+    "all": 12,
+    "steamiron": 11
+   },
+   "philips": {
+    "steamiron": 26
+   },
+   "kleezen": {
+    "steamiron": 4
+   },
+   "tefal": {
+    "steamiron": 10
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-11-30": {
+   "haan": {
+    "all": 46,
+    "steamiron": 19,
+    "bedding": 7,
+    "steamcleaner": 22
+   },
+   "shark": {
+    "all": 7,
+    "steamcleaner": 3
+   },
+   "karcher": {
+    "all": 12,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 18,
+    "steamcleaner": 15
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 10,
+    "steamcleaner": 6
+   },
+   "blackdecker": {
+    "all": 9
+   },
+   "atocare": {
+    "all": 14,
+    "bedding": 10
+   },
+   "raycop": {
+    "all": 7,
+    "bedding": 7
+   },
+   "bomann": {
+    "all": 10,
+    "steamiron": 7
+   },
+   "philips": {
+    "steamiron": 31
+   },
+   "kleezen": {
+    "steamiron": 4
+   },
+   "tefal": {
+    "steamiron": 22
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-12-01": {
+   "haan": {
+    "all": 32,
+    "steamiron": 8,
+    "steamcleaner": 13,
+    "bedding": 8
+   },
+   "karcher": {
+    "all": 19,
+    "steamcleaner": 9
+   },
+   "bissell": {
+    "all": 30,
+    "steamcleaner": 21
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 6
+   },
+   "blackdecker": {
+    "all": 8
+   },
+   "atocare": {
+    "all": 9,
+    "bedding": 5
+   },
+   "raycop": {
+    "all": 9,
+    "bedding": 9
+   },
+   "bomann": {
+    "all": 13,
+    "steamiron": 12
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 3
+   },
+   "philips": {
+    "steamiron": 22
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "tefal": {
+    "steamiron": 8
+   },
+   "panasonic": {
+    "bedding": 8
+   }
+  },
+  "2026-12-02": {
+   "haan": {
+    "all": 29,
+    "steamiron": 11,
+    "steamcleaner": 8,
+    "bedding": 6
+   },
+   "karcher": {
+    "all": 15,
+    "steamcleaner": 5
+   },
+   "bissell": {
+    "all": 11,
+    "steamcleaner": 8
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 7
+   },
+   "atocare": {
+    "all": 5,
+    "bedding": 4
+   },
+   "raycop": {
+    "all": 8,
+    "bedding": 8
+   },
+   "bomann": {
+    "all": 14,
+    "steamiron": 11
+   },
+   "shark": {
+    "all": 9,
+    "steamcleaner": 5
+   },
+   "philips": {
+    "steamiron": 23
+   },
+   "kleezen": {
+    "steamiron": 4
+   },
+   "tefal": {
+    "steamiron": 9
+   },
+   "everybot": {
+    "bedding": 4
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-12-03": {
+   "haan": {
+    "all": 29,
+    "steamiron": 12,
+    "steamcleaner": 8,
+    "bedding": 9
+   },
+   "shark": {
+    "all": 11,
+    "steamcleaner": 6
+   },
+   "karcher": {
+    "all": 19,
+    "steamcleaner": 5
+   },
+   "bissell": {
+    "all": 13,
+    "steamcleaner": 7
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 3
+   },
+   "atocare": {
+    "all": 16,
+    "bedding": 12
+   },
+   "raycop": {
+    "all": 12,
+    "bedding": 12
+   },
+   "bomann": {
+    "all": 10,
+    "steamiron": 9
+   },
+   "philips": {
+    "steamiron": 15
+   },
+   "kleezen": {
+    "steamiron": 2
+   },
+   "tefal": {
+    "steamiron": 18
+   },
+   "panasonic": {
+    "bedding": 11
+   }
+  },
+  "2026-12-04": {
+   "haan": {
+    "all": 23,
+    "steamiron": 7,
+    "steamcleaner": 5,
+    "bedding": 9
+   },
+   "karcher": {
+    "all": 11,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 12,
+    "steamcleaner": 6
+   },
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 5
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "atocare": {
+    "all": 8,
+    "bedding": 2
+   },
+   "raycop": {
+    "all": 13,
+    "bedding": 12
+   },
+   "bomann": {
+    "all": 20,
+    "steamiron": 17
+   },
+   "shark": {
+    "all": 12,
+    "steamcleaner": 5
+   },
+   "philips": {
+    "steamiron": 11
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "tefal": {
+    "steamiron": 17
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-12-05": {
+   "haan": {
+    "all": 25,
+    "bedding": 7,
+    "steamcleaner": 8,
+    "steamiron": 8
+   },
+   "karcher": {
+    "all": 11,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 18,
+    "steamcleaner": 12
+   },
+   "airbona": {
+    "all": 1
+   },
+   "homeart": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "atocare": {
+    "all": 2,
+    "bedding": 2
+   },
+   "raycop": {
+    "all": 8,
+    "bedding": 8
+   },
+   "bomann": {
+    "all": 13,
+    "steamiron": 10
+   },
+   "shark": {
+    "all": 4,
+    "steamcleaner": 1
+   },
+   "philips": {
+    "steamiron": 17
+   },
+   "kleezen": {
+    "steamiron": 12
+   },
+   "tefal": {
+    "steamiron": 7
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-12-06": {
+   "haan": {
+    "all": 30,
+    "steamcleaner": 5,
+    "bedding": 8,
+    "steamiron": 7
+   },
+   "shark": {
+    "all": 9,
+    "steamcleaner": 2
+   },
+   "karcher": {
+    "all": 10,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 15,
+    "steamcleaner": 12
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 5
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "atocare": {
+    "all": 8,
+    "bedding": 7
+   },
+   "raycop": {
+    "all": 6,
+    "bedding": 6
+   },
+   "bomann": {
+    "all": 7,
+    "steamiron": 7
+   },
+   "philips": {
+    "steamiron": 15
+   },
+   "kleezen": {
+    "steamiron": 9
+   },
+   "tefal": {
+    "steamiron": 7
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 6
+   }
+  },
+  "2026-12-07": {
+   "haan": {
+    "all": 52,
+    "steamcleaner": 7,
+    "bedding": 11,
+    "steamiron": 28
+   },
+   "shark": {
+    "all": 11,
+    "steamcleaner": 5
+   },
+   "karcher": {
+    "all": 15,
+    "steamcleaner": 7
+   },
+   "bissell": {
+    "all": 16,
+    "steamcleaner": 9
+   },
+   "homeart": {
+    "all": 9,
+    "steamcleaner": 8
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "atocare": {
+    "all": 10,
+    "bedding": 7
+   },
+   "raycop": {
+    "all": 10,
+    "bedding": 10
+   },
+   "bomann": {
+    "all": 9,
+    "steamiron": 8
+   },
+   "philips": {
+    "steamiron": 39
+   },
+   "kleezen": {
+    "steamiron": 9
+   },
+   "tefal": {
+    "steamiron": 103
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 6
+   }
+  },
+  "2026-12-08": {
+   "haan": {
+    "all": 43,
+    "bedding": 15,
+    "steamcleaner": 9,
+    "steamiron": 11
+   },
+   "shark": {
+    "all": 11,
+    "steamcleaner": 2
+   },
+   "karcher": {
+    "all": 16,
+    "steamcleaner": 9
+   },
+   "bissell": {
+    "all": 18,
+    "steamcleaner": 12
+   },
+   "airbona": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "atocare": {
+    "all": 13,
+    "bedding": 10
+   },
+   "raycop": {
+    "all": 14,
+    "bedding": 13
+   },
+   "bomann": {
+    "all": 12,
+    "steamiron": 9
+   },
+   "philips": {
+    "steamiron": 26
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "tefal": {
+    "steamiron": 30
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-12-09": {
+   "haan": {
+    "all": 43,
+    "steamcleaner": 12,
+    "bedding": 9,
+    "steamiron": 17
+   },
+   "shark": {
+    "all": 15,
+    "steamcleaner": 5
+   },
+   "karcher": {
+    "all": 13,
+    "steamcleaner": 4
+   },
+   "bissell": {
+    "all": 17,
+    "steamcleaner": 14
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 5
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "atocare": {
+    "all": 11,
+    "bedding": 9
+   },
+   "raycop": {
+    "all": 10,
+    "bedding": 10
+   },
+   "bomann": {
+    "all": 11,
+    "steamiron": 8
+   },
+   "philips": {
+    "steamiron": 28
+   },
+   "kleezen": {
+    "steamiron": 7
+   },
+   "tefal": {
+    "steamiron": 27
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-12-10": {
+   "haan": {
+    "all": 43,
+    "bedding": 11,
+    "steamcleaner": 13,
+    "steamiron": 16
+   },
+   "shark": {
+    "all": 10,
+    "steamcleaner": 5
+   },
+   "karcher": {
+    "all": 15,
+    "steamcleaner": 5
+   },
+   "bissell": {
+    "all": 15,
+    "steamcleaner": 11
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "homeart": {
+    "all": 9,
+    "steamcleaner": 6
+   },
+   "blackdecker": {
+    "all": 14
+   },
+   "atocare": {
+    "all": 11,
+    "bedding": 9
+   },
+   "raycop": {
+    "all": 10,
+    "bedding": 10
+   },
+   "bomann": {
+    "all": 10,
+    "steamiron": 10
+   },
+   "philips": {
+    "steamiron": 32
+   },
+   "kleezen": {
+    "steamiron": 10
+   },
+   "tefal": {
+    "steamiron": 24
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-12-11": {
+   "haan": {
+    "all": 37,
+    "bedding": 9,
+    "steamcleaner": 10,
+    "steamiron": 14
+   },
+   "shark": {
+    "all": 11,
+    "steamcleaner": 3
+   },
+   "karcher": {
+    "all": 6,
+    "steamcleaner": 1
+   },
+   "bissell": {
+    "all": 23,
+    "steamcleaner": 20
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 7
+   },
+   "atocare": {
+    "all": 5,
+    "bedding": 4
+   },
+   "raycop": {
+    "all": 12,
+    "bedding": 11
+   },
+   "bomann": {
+    "all": 9,
+    "steamiron": 7
+   },
+   "philips": {
+    "steamiron": 15
+   },
+   "kleezen": {
+    "steamiron": 5
+   },
+   "tefal": {
+    "steamiron": 20
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-12-12": {
+   "haan": {
+    "all": 35,
+    "steamcleaner": 13,
+    "bedding": 8,
+    "steamiron": 8
+   },
+   "shark": {
+    "all": 10,
+    "steamcleaner": 4
+   },
+   "karcher": {
+    "all": 8,
+    "steamcleaner": 4
+   },
+   "bissell": {
+    "all": 22,
+    "steamcleaner": 22
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 6
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "atocare": {
+    "all": 5,
+    "bedding": 5
+   },
+   "raycop": {
+    "all": 12,
+    "bedding": 12
+   },
+   "bomann": {
+    "all": 6,
+    "steamiron": 3
+   },
+   "philips": {
+    "steamiron": 16
+   },
+   "kleezen": {
+    "steamiron": 4
+   },
+   "tefal": {
+    "steamiron": 8
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-12-13": {
+   "haan": {
+    "all": 42,
+    "steamcleaner": 10,
+    "bedding": 15,
+    "steamiron": 11
+   },
+   "shark": {
+    "all": 8,
+    "steamcleaner": 2
+   },
+   "karcher": {
+    "all": 10,
+    "steamcleaner": 5
+   },
+   "bissell": {
+    "all": 15,
+    "steamcleaner": 11
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 6
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "atocare": {
+    "all": 14,
+    "bedding": 10
+   },
+   "raycop": {
+    "all": 11,
+    "bedding": 11
+   },
+   "bomann": {
+    "all": 9,
+    "steamiron": 4
+   },
+   "philips": {
+    "steamiron": 17
+   },
+   "kleezen": {
+    "steamiron": 6
+   },
+   "tefal": {
+    "steamiron": 11
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  },
+  "2026-12-14": {
+   "haan": {
+    "all": 59,
+    "bedding": 17,
+    "steamcleaner": 16,
+    "steamiron": 16
+   },
+   "shark": {
+    "all": 10,
+    "steamcleaner": 3
+   },
+   "karcher": {
+    "all": 13,
+    "steamcleaner": 4
+   },
+   "bissell": {
+    "all": 21,
+    "steamcleaner": 17
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 6
+   },
+   "blackdecker": {
+    "all": 3
+   },
+   "atocare": {
+    "all": 8,
+    "bedding": 2
+   },
+   "raycop": {
+    "all": 12,
+    "bedding": 12
+   },
+   "bomann": {
+    "all": 6,
+    "steamiron": 6
+   },
+   "philips": {
+    "steamiron": 29
+   },
+   "kleezen": {
+    "steamiron": 5
+   },
+   "tefal": {
+    "steamiron": 7
+   },
+   "everybot": {
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 8
+   }
+  },
+  "2026-12-15": {
+   "haan": {
+    "all": 54,
+    "steamcleaner": 17,
+    "bedding": 16,
+    "steamiron": 16
+   },
+   "shark": {
+    "all": 8
+   },
+   "karcher": {
+    "all": 10,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 18,
+    "steamcleaner": 15
+   },
+   "homeart": {
+    "all": 3,
+    "steamcleaner": 3
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "atocare": {
+    "all": 7,
+    "bedding": 5
+   },
+   "raycop": {
+    "all": 13,
+    "bedding": 13
+   },
+   "bomann": {
+    "all": 13,
+    "steamiron": 12
+   },
+   "philips": {
+    "steamiron": 21
+   },
+   "kleezen": {
+    "steamiron": 7
+   },
+   "tefal": {
+    "steamiron": 10
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-12-16": {
+   "haan": {
+    "all": 57,
+    "steamcleaner": 18,
+    "bedding": 12,
+    "steamiron": 17
+   },
+   "karcher": {
+    "all": 12,
+    "steamcleaner": 8
+   },
+   "bissell": {
+    "all": 21,
+    "steamcleaner": 17
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 8,
+    "steamcleaner": 6
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "atocare": {
+    "all": 7,
+    "bedding": 6
+   },
+   "raycop": {
+    "all": 5,
+    "bedding": 5
+   },
+   "bomann": {
+    "all": 11,
+    "steamiron": 9
+   },
+   "shark": {
+    "all": 6,
+    "steamcleaner": 2
+   },
+   "philips": {
+    "steamiron": 26
+   },
+   "kleezen": {
+    "steamiron": 5
+   },
+   "tefal": {
+    "steamiron": 21
+   },
+   "panasonic": {
+    "bedding": 11
+   }
+  },
+  "2026-12-17": {
+   "haan": {
+    "all": 57,
+    "bedding": 14,
+    "steamcleaner": 18,
+    "steamiron": 16
+   },
+   "shark": {
+    "all": 146,
+    "steamcleaner": 7
+   },
+   "karcher": {
+    "all": 18,
+    "steamcleaner": 10
+   },
+   "bissell": {
+    "all": 27,
+    "steamcleaner": 21
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 5,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 6
+   },
+   "atocare": {
+    "all": 13,
+    "bedding": 8
+   },
+   "raycop": {
+    "all": 9,
+    "bedding": 9
+   },
+   "bomann": {
+    "all": 11,
+    "steamiron": 10
+   },
+   "philips": {
+    "steamiron": 32
+   },
+   "kleezen": {
+    "steamiron": 9
+   },
+   "tefal": {
+    "steamiron": 17
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-12-18": {
+   "haan": {
+    "all": 38,
+    "steamcleaner": 16,
+    "steamiron": 9,
+    "bedding": 7
+   },
+   "shark": {
+    "all": 110,
+    "steamcleaner": 4
+   },
+   "karcher": {
+    "all": 12,
+    "steamcleaner": 5
+   },
+   "bissell": {
+    "all": 15,
+    "steamcleaner": 10
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 6
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "atocare": {
+    "all": 8,
+    "bedding": 5
+   },
+   "raycop": {
+    "all": 9,
+    "bedding": 9
+   },
+   "bomann": {
+    "all": 13,
+    "steamiron": 12
+   },
+   "philips": {
+    "steamiron": 25
+   },
+   "kleezen": {
+    "steamiron": 7
+   },
+   "tefal": {
+    "steamiron": 11
+   },
+   "everybot": {
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-12-19": {
+   "haan": {
+    "all": 40,
+    "bedding": 6,
+    "steamcleaner": 9,
+    "steamiron": 17
+   },
+   "shark": {
+    "all": 82,
+    "steamcleaner": 2
+   },
+   "karcher": {
+    "all": 14,
+    "steamcleaner": 7
+   },
+   "bissell": {
+    "all": 23,
+    "steamcleaner": 17
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 4,
+    "steamcleaner": 2
+   },
+   "blackdecker": {
+    "all": 3
+   },
+   "atocare": {
+    "all": 6,
+    "bedding": 4
+   },
+   "raycop": {
+    "all": 18,
+    "bedding": 18
+   },
+   "bomann": {
+    "all": 9,
+    "steamiron": 7
+   },
+   "philips": {
+    "steamiron": 18
+   },
+   "kleezen": {
+    "steamiron": 3
+   },
+   "tefal": {
+    "steamiron": 9
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-12-20": {
+   "haan": {
+    "all": 48,
+    "steamcleaner": 19,
+    "bedding": 9,
+    "steamiron": 15
+   },
+   "shark": {
+    "all": 85,
+    "steamcleaner": 1
+   },
+   "karcher": {
+    "all": 8,
+    "steamcleaner": 3
+   },
+   "bissell": {
+    "all": 15,
+    "steamcleaner": 11
+   },
+   "homeart": {
+    "all": 12,
+    "steamcleaner": 8
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "atocare": {
+    "all": 7,
+    "bedding": 7
+   },
+   "raycop": {
+    "all": 16,
+    "bedding": 15
+   },
+   "bomann": {
+    "all": 15,
+    "steamiron": 15
+   },
+   "philips": {
+    "steamiron": 27
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "tefal": {
+    "steamiron": 13
+   },
+   "everybot": {
+    "bedding": 2
+   },
+   "panasonic": {
+    "bedding": 5
+   }
+  },
+  "2026-12-21": {
+   "haan": {
+    "all": 53,
+    "steamcleaner": 21,
+    "bedding": 11,
+    "steamiron": 15
+   },
+   "shark": {
+    "all": 151,
+    "steamcleaner": 7
+   },
+   "karcher": {
+    "all": 14,
+    "steamcleaner": 8
+   },
+   "bissell": {
+    "all": 28,
+    "steamcleaner": 22
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 7,
+    "steamcleaner": 4
+   },
+   "blackdecker": {
+    "all": 5
+   },
+   "atocare": {
+    "all": 15,
+    "bedding": 12
+   },
+   "raycop": {
+    "all": 10,
+    "bedding": 9
+   },
+   "bomann": {
+    "all": 18,
+    "steamiron": 16
+   },
+   "philips": {
+    "steamiron": 23
+   },
+   "kleezen": {
+    "steamiron": 5
+   },
+   "tefal": {
+    "steamiron": 8
+   },
+   "everybot": {
+    "bedding": 3
+   },
+   "panasonic": {
+    "bedding": 3
+   }
+  },
+  "2026-12-22": {
+   "haan": {
+    "all": 67,
+    "steamcleaner": 29,
+    "bedding": 14,
+    "steamiron": 15
+   },
+   "shark": {
+    "all": 141,
+    "steamcleaner": 1
+   },
+   "karcher": {
+    "all": 19,
+    "steamcleaner": 5
+   },
+   "bissell": {
+    "all": 29,
+    "steamcleaner": 22
+   },
+   "airbona": {
+    "all": 1,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 14,
+    "steamcleaner": 12
+   },
+   "blackdecker": {
+    "all": 4
+   },
+   "atocare": {
+    "all": 13,
+    "bedding": 12
+   },
+   "raycop": {
+    "all": 13,
+    "bedding": 13
+   },
+   "bomann": {
+    "all": 13,
+    "steamiron": 12
+   },
+   "philips": {
+    "steamiron": 25
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "tefal": {
+    "steamiron": 9
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2026-12-23": {
+   "haan": {
+    "all": 64,
+    "steamcleaner": 17,
+    "bedding": 10,
+    "steamiron": 23
+   },
+   "shark": {
+    "all": 107,
+    "steamcleaner": 5
+   },
+   "karcher": {
+    "all": 10,
+    "steamcleaner": 4
+   },
+   "bissell": {
+    "all": 25,
+    "steamcleaner": 16
+   },
+   "airbona": {
+    "all": 3
+   },
+   "homeart": {
+    "all": 9,
+    "steamcleaner": 5
+   },
+   "blackdecker": {
+    "all": 2
+   },
+   "atocare": {
+    "all": 16,
+    "bedding": 12
+   },
+   "raycop": {
+    "all": 16,
+    "bedding": 16
+   },
+   "bomann": {
+    "all": 22,
+    "steamiron": 18
+   },
+   "philips": {
+    "steamiron": 39
+   },
+   "kleezen": {
+    "steamiron": 12
+   },
+   "tefal": {
+    "steamiron": 20
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 7
+   }
+  },
+  "2026-12-24": {
+   "haan": {
+    "all": 36,
+    "steamcleaner": 10,
+    "bedding": 5,
+    "steamiron": 14
+   },
+   "shark": {
+    "all": 72,
+    "steamcleaner": 1
+   },
+   "karcher": {
+    "all": 7,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 18,
+    "steamcleaner": 12
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 6,
+    "steamcleaner": 3
+   },
+   "blackdecker": {
+    "all": 1
+   },
+   "atocare": {
+    "all": 6,
+    "bedding": 2
+   },
+   "raycop": {
+    "all": 16,
+    "bedding": 16
+   },
+   "bomann": {
+    "all": 11,
+    "steamiron": 10
+   },
+   "philips": {
+    "steamiron": 17
+   },
+   "kleezen": {
+    "steamiron": 5
+   },
+   "tefal": {
+    "steamiron": 11
+   },
+   "everybot": {
+    "bedding": 1
+   },
+   "panasonic": {
+    "bedding": 2
+   }
+  }
+ },
+ "updatedAt": "2026-12-24T13:54:44.595+09:00"
+}

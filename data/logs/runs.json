@@ -1,0 +1,254 @@
+[
+ {
+  "runAt": "2026-12-24T13:54:44.627+09:00",
+  "date": "2026-12-24",
+  "durationMs": 408534,
+  "summary": {
+   "ok": 40,
+   "skipped": 0,
+   "error": 0
+  },
+  "results": [
+   {
+    "collector": "shopping",
+    "target": "all",
+    "status": "ok",
+    "message": "업체 10곳 중 클릭 데이터 있음 10곳"
+   },
+   {
+    "collector": "shopping",
+    "target": "steamcleaner",
+    "status": "ok",
+    "message": "업체 6곳 중 클릭 데이터 있음 6곳"
+   },
+   {
+    "collector": "shopping",
+    "target": "steamiron",
+    "status": "ok",
+    "message": "업체 5곳 중 클릭 데이터 있음 5곳"
+   },
+   {
+    "collector": "shopping",
+    "target": "bedding",
+    "status": "ok",
+    "message": "업체 5곳 중 클릭 데이터 있음 5곳"
+   },
+   {
+    "collector": "blog",
+    "target": "한경희 청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 647건 · 1,000건 한도로 2026-12-06 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "한경희 다리미",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 949건 · 1,000건 한도로 2026-10-14 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "샤크 청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 894건 · 1,000건 한도로 2026-12-18 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "샤크 다리미",
+    "status": "ok",
+    "message": "300건 읽음 · 새 글 169건"
+   },
+   {
+    "collector": "blog",
+    "target": "카처 청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 718건 · 1,000건 한도로 2026-10-15 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "카처 다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 22건"
+   },
+   {
+    "collector": "blog",
+    "target": "비쎌 청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 975건 · 1,000건 한도로 2026-11-02 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "비쎌 다리미",
+    "status": "ok",
+    "message": "300건 읽음 · 새 글 140건"
+   },
+   {
+    "collector": "blog",
+    "target": "에어보나 청소기",
+    "status": "ok",
+    "message": "800건 읽음 · 새 글 339건"
+   },
+   {
+    "collector": "blog",
+    "target": "에어보나 다리미",
+    "status": "ok",
+    "message": "31건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "홈앤아트 청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 180건 · 1,000건 한도로 2026-11-27 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "홈앤아트 다리미",
+    "status": "ok",
+    "message": "200건 읽음 · 새 글 104건"
+   },
+   {
+    "collector": "blog",
+    "target": "블랙앤데커 청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 583건 · 1,000건 한도로 2026-08-25 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "블랙앤데커 다리미",
+    "status": "ok",
+    "message": "200건 읽음 · 새 글 72건"
+   },
+   {
+    "collector": "blog",
+    "target": "아토케어 청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 662건 · 1,000건 한도로 2026-10-20 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "아토케어 다리미",
+    "status": "ok",
+    "message": "200건 읽음 · 새 글 6건"
+   },
+   {
+    "collector": "blog",
+    "target": "레이캅 청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 983건 · 1,000건 한도로 2026-09-08 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "레이캅 다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 1건"
+   },
+   {
+    "collector": "blog",
+    "target": "보만 청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 688건 · 1,000건 한도로 2026-07-18 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "보만 다리미",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 923건 · 1,000건 한도로 2026-09-19 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "한경희 스팀청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 457건 · 1,000건 한도로 2026-10-30 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "샤크 스팀청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 716건 · 1,000건 한도로 2026-09-01 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "카처 스팀청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 423건 · 1,000건 한도로 2026-07-17 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "비쎌 스팀청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 191건 · 1,000건 한도로 2026-10-18 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "에어보나 스팀청소기",
+    "status": "ok",
+    "message": "400건 읽음 · 새 글 7건"
+   },
+   {
+    "collector": "blog",
+    "target": "홈앤아트 스팀청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 439건 · 1,000건 한도로 2026-09-01 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "한경희 스팀다리미",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 23건 · 1,000건 한도로 2026-10-13 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "보만 스팀다리미",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 14건 · 1,000건 한도로 2026-09-19 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "필립스 스팀다리미",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 939건 · 1,000건 한도로 2026-11-15 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "끌리젠 스팀다리미",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 981건 · 1,000건 한도로 2026-09-17 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "테팔 스팀다리미",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 858건 · 1,000건 한도로 2026-10-20 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "한경희 침구청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 540건 · 1,000건 한도로 2026-10-07 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "아토케어 침구청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 1건 · 1,000건 한도로 2026-12-16 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "레이캅 침구청소기",
+    "status": "ok",
+    "message": "1000건 읽음 · 새 글 26건 · 1,000건 한도로 2026-09-05 이후만 확인"
+   },
+   {
+    "collector": "blog",
+    "target": "에브리봇 침구청소기",
+    "status": "ok",
+    "message": "300건 읽음 · 새 글 160건"
+   },
+   {
+    "collector": "blog",
+    "target": "파나소닉 침구청소기",
+    "status": "ok",
+    "message": "800건 읽음 · 새 글 609건"
+   }
+  ]
+ }
+]
