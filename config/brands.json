@@ -1,0 +1,27 @@
+{
+  "_설명": "모니터링 대상. own=true 는 자사. main=true 는 '전체 경쟁사' 표에 나오는 업체(제품별 표에만 나오는 업체는 false). shopKeywords=쇼핑인사이트에서 조회할 업체명(여러 개면 합산). mustInclude=블로그 제목·요약에 하나 이상 있어야 하는 단어. wordStart=true 이면 그 단어가 다른 한글에 이어 붙은 경우(예: 정보만, 아기샤크)를 제외. metaPageIds=메타 공식 페이지 ID, metaKeywords=광고 링크 제목에 있으면 그 업체 광고로 봄(판매처 광고 포함).",
+  "shopping": { "_설명": "category=네이버쇼핑 분야 코드(50000003=디지털/가전). anchor=전체 경쟁사 표에서 조회 묶음끼리 척도를 맞출 기준 업체 id. 매주 클릭이 꾸준한 업체여야 함", "category": "50000003", "categoryName": "디지털/가전", "anchor": "karcher", "weeks": 26 },
+  "blog": { "_설명": "전체 경쟁사 표는 '업체명 + baseWords' 로 검색하고, 업체명과 baseWords 중 하나가 함께 나온 글만 셈. weeks=첫 수집 때 거슬러 올라갈 주 수(검색어마다 최신 1,000건까지)", "baseWords": ["청소기", "다리미"], "weeks": 26 },
+  "groups": [
+    { "id": "steamcleaner", "name": "스팀청소기", "word": "스팀청소기", "brands": ["haan", "shark", "karcher", "bissell", "airbona", "homeart"], "adWords": ["스팀", "steam"], "adExclude": ["다리미"] },
+    { "id": "steamiron", "name": "스팀다리미", "word": "스팀다리미", "brands": ["haan", "bomann", "philips", "kleezen", "tefal"], "adWords": ["다리미"], "adExclude": [] },
+    { "id": "bedding", "name": "침구청소기", "word": "침구청소기", "brands": ["haan", "atocare", "raycop", "everybot", "panasonic"], "adWords": ["침구"], "adExclude": [] }
+  ],
+  "brands": [
+    { "id": "haan", "name": "한경희생활과학", "short": "한경희", "own": true, "main": true, "shopKeywords": ["한경희", "한경희생활과학"], "mustInclude": ["한경희"], "metaPageIds": [], "metaKeywords": ["한경희"] },
+    { "id": "shark", "name": "샤크", "main": true, "shopKeywords": ["샤크"], "mustInclude": ["샤크"], "wordStart": true, "metaPageIds": ["1029979443535475"], "metaKeywords": ["샤크청소기", "샤크무선청소기", "샤크스팀", "샤크닌자"] },
+    { "id": "karcher", "name": "카처", "main": true, "shopKeywords": ["카처"], "mustInclude": ["카처", "karcher"], "metaPageIds": ["332295656974582"], "metaKeywords": ["카처"] },
+    { "id": "bissell", "name": "비쎌", "main": true, "shopKeywords": ["비쎌"], "mustInclude": ["비쎌", "비셀", "bissell"], "metaPageIds": ["102086352694444"], "metaKeywords": ["비쎌"] },
+    { "id": "airbona", "name": "에어보나", "main": true, "shopKeywords": ["에어보나"], "mustInclude": ["에어보나"], "metaPageIds": [], "metaKeywords": ["에어보나"] },
+    { "id": "homeart", "name": "홈앤아트", "main": true, "shopKeywords": ["홈앤아트"], "mustInclude": ["홈앤아트"], "metaPageIds": ["106080832364840"], "metaKeywords": ["홈앤아트"] },
+    { "id": "blackdecker", "name": "블랙앤데커", "main": true, "shopKeywords": ["블랙앤데커"], "mustInclude": ["블랙앤데커", "블랙앤덱커", "블랙데커"], "metaPageIds": [], "metaKeywords": ["블랙앤데커"] },
+    { "id": "atocare", "name": "아토케어", "main": true, "shopKeywords": ["아토케어"], "mustInclude": ["아토케어"], "metaPageIds": [], "metaKeywords": ["아토케어"] },
+    { "id": "raycop", "name": "레이캅", "main": true, "shopKeywords": ["레이캅"], "mustInclude": ["레이캅", "raycop"], "metaPageIds": [], "metaKeywords": ["레이캅"] },
+    { "id": "bomann", "name": "보만", "main": true, "shopKeywords": ["보만"], "mustInclude": ["보만", "bomann"], "wordStart": true, "metaPageIds": [], "metaKeywords": ["보만다리미", "보만스팀", "보만핸디", "보만무선", "bomann"] },
+    { "id": "philips", "name": "필립스", "shopKeywords": ["필립스"], "mustInclude": ["필립스", "philips"], "metaPageIds": [], "metaKeywords": ["필립스다리미", "필립스스팀", "필립스핸디"] },
+    { "id": "kleezen", "name": "끌리젠", "shopKeywords": ["끌리젠"], "mustInclude": ["끌리젠"], "metaPageIds": [], "metaKeywords": ["끌리젠"] },
+    { "id": "tefal", "name": "테팔", "shopKeywords": ["테팔"], "mustInclude": ["테팔", "tefal"], "metaPageIds": ["122716994572689"], "metaKeywords": ["테팔"] },
+    { "id": "everybot", "name": "에브리봇", "shopKeywords": ["에브리봇"], "mustInclude": ["에브리봇"], "metaPageIds": ["304971420327349"], "metaKeywords": ["에브리봇"] },
+    { "id": "panasonic", "name": "파나소닉", "shopKeywords": ["파나소닉"], "mustInclude": ["파나소닉", "panasonic"], "metaPageIds": ["336049989813582"], "metaKeywords": ["파나소닉침구", "파나소닉청소기"] }
+  ]
+}

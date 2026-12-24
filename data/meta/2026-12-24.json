@@ -1,0 +1,588 @@
+{
+ "date": "2026-12-24",
+ "status": {
+  "haan": {
+   "matched": 7
+  },
+  "airbona": {
+   "matched": 0
+  },
+  "raycop": {
+   "matched": 0
+  },
+  "homeart": {
+   "matched": 3,
+   "pageTotal": 3,
+   "pageFetched": 3
+  },
+  "atocare": {
+   "matched": 0
+  },
+  "philips": {
+   "matched": 0
+  },
+  "bissell": {
+   "matched": 10,
+   "pageTotal": 9,
+   "pageFetched": 9
+  },
+  "shark": {
+   "matched": 25,
+   "pageTotal": 42,
+   "pageFetched": 25
+  },
+  "karcher": {
+   "matched": 25,
+   "pageTotal": 28,
+   "pageFetched": 25
+  },
+  "kleezen": {
+   "matched": 1
+  },
+  "panasonic": {
+   "matched": 9,
+   "pageTotal": 9,
+   "pageFetched": 9
+  },
+  "blackdecker": {
+   "matched": 1
+  },
+  "bomann": {
+   "matched": 0
+  },
+  "tefal": {
+   "matched": 25,
+   "pageTotal": 67,
+   "pageFetched": 25
+  },
+  "everybot": {
+   "matched": 3,
+   "pageTotal": 3,
+   "pageFetched": 3
+  }
+ },
+ "ads": [
+  {
+   "brand": "haan",
+   "copy": "한경희 가습기 공식몰 특가 5만원대",
+   "official": false,
+   "pageName": "TBY4 티바이포",
+   "count": 3,
+   "start": "2026-12-23",
+   "adId": "1499188422419305"
+  },
+  {
+   "brand": "haan",
+   "copy": "한경희생활과학 3WAY 스탠드 선풍기 보관가방 - 스탠드형 | 쿠팡",
+   "official": false,
+   "pageName": "moncrew_0",
+   "count": 1,
+   "start": "2026-06-27",
+   "adId": "2467312623699084"
+  },
+  {
+   "brand": "homeart",
+   "copy": "🚗 차량부터 집까지 티니 하나로 간편 청소",
+   "official": true,
+   "pageName": "홈앤아트",
+   "count": 1,
+   "start": "2026-12-15",
+   "adId": "1922482528749791"
+  },
+  {
+   "brand": "homeart",
+   "copy": "❄️ 부담 덜고 준비하는 따뜻한 겨울",
+   "official": true,
+   "pageName": "홈앤아트",
+   "count": 1,
+   "start": "2026-12-11",
+   "adId": "1849561739583856"
+  },
+  {
+   "brand": "homeart",
+   "copy": "🔥 130℃ 고온 스팀 퓨어 청소기",
+   "official": true,
+   "pageName": "홈앤아트",
+   "count": 1,
+   "start": "2026-11-26",
+   "adId": "1911050150350437"
+  },
+  {
+   "brand": "bissell",
+   "copy": "🔔Year-end sale alert!",
+   "official": true,
+   "pageName": "비쎌 코리아",
+   "count": 3,
+   "start": "2026-12-22",
+   "adId": "1224513083867390"
+  },
+  {
+   "brand": "bissell",
+   "copy": "✨ 파티 후 뒷정리도 스팀으로 깔끔하게!",
+   "official": true,
+   "pageName": "비쎌 코리아",
+   "count": 2,
+   "start": "2026-12-22",
+   "adId": "1881537109856966"
+  },
+  {
+   "brand": "bissell",
+   "copy": "🎉 더 깊은 청소를 더 좋은 가격에! 연말 특별 혜택을 만나보세요!",
+   "official": true,
+   "pageName": "비쎌 코리아",
+   "count": 2,
+   "start": "2026-12-22",
+   "adId": "1227370909980162"
+  },
+  {
+   "brand": "bissell",
+   "copy": "한 해의 마무리는 더 깊고 깨끗하게!✨",
+   "official": true,
+   "pageName": "비쎌 코리아",
+   "count": 1,
+   "start": "2026-12-21",
+   "adId": "1541027264536735"
+  },
+  {
+   "brand": "bissell",
+   "copy": "True Clean의 진실, 우리는 놓치고 있었어요",
+   "official": true,
+   "pageName": "비쎌 코리아",
+   "count": 1,
+   "start": "2026-12-21",
+   "adId": "1517344227194412"
+  },
+  {
+   "brand": "bissell",
+   "copy": "비쎌 스팟클린 C5 3928S 패브릭 소파 카페트 침대 매트리스 습식 매트리스 습식 청소기 | 비쎌 슬림 스팀청소기 DAILY 패키지 | 비쎌 슬림 스팀청소기 DAILY2 패키지 외",
+   "official": false,
+   "pageName": "Naverplus.store",
+   "count": 1,
+   "start": "2026-05-28",
+   "adId": "2006417889948329"
+  },
+  {
+   "brand": "shark",
+   "copy": "✨ 1.7kg 초경량 샤크 무선 청소기 연말 특가!",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-23",
+   "adId": "1647300236619897"
+  },
+  {
+   "brand": "shark",
+   "copy": "",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 7,
+   "start": "2026-12-22",
+   "adId": "1182993117776344"
+  },
+  {
+   "brand": "shark",
+   "copy": "❄️ 우리 집에 맞는 샤크 청소기, 첫 구매 20% 할인",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-21",
+   "adId": "3310068309184044"
+  },
+  {
+   "brand": "shark",
+   "copy": "🧹 겨울맞이 대청소 필수 청소기, 이달의 쿠폰 15%!",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-21",
+   "adId": "1672048607711197"
+  },
+  {
+   "brand": "shark",
+   "copy": "🧹 바닥을 감지하는 스마트한 청소기, 이달의 쿠폰 15%!",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-21",
+   "adId": "1688853146315617"
+  },
+  {
+   "brand": "shark",
+   "copy": "🧹 자동 먼지 비움 청소기, 이달의 쿠폰 15%!",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-21",
+   "adId": "1653827499083472"
+  },
+  {
+   "brand": "shark",
+   "copy": "🤖바닥을 감지하는 스마트한 청소기, 첫 구매 20% 할인",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-21",
+   "adId": "1522604503161358"
+  },
+  {
+   "brand": "shark",
+   "copy": "🧹 2.3kg 초경량 청소기, 첫 구매 20% 할인",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-21",
+   "adId": "1170829529200485"
+  },
+  {
+   "brand": "shark",
+   "copy": "🧹 3in1 물걸레 청소기, 첫 구매 20% 할인",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-21",
+   "adId": "1160812686796412"
+  },
+  {
+   "brand": "karcher",
+   "copy": "세제 없이 99.99% 살균 ✨ 스팀청소기 최대 24% 할인",
+   "official": true,
+   "pageName": "Kärcher",
+   "count": 4,
+   "start": "2026-12-18",
+   "adId": "1177417098105871"
+  },
+  {
+   "brand": "karcher",
+   "copy": "소파·매트리스 집에서 물세척! 🛋️ 지금 최대 24% 특가",
+   "official": true,
+   "pageName": "Kärcher",
+   "count": 2,
+   "start": "2026-12-18",
+   "adId": "1194371659943139"
+  },
+  {
+   "brand": "karcher",
+   "copy": "카처 무선 청소기가 9만 원대?! 😱 역대급 최대 77% 할인",
+   "official": true,
+   "pageName": "Kärcher",
+   "count": 2,
+   "start": "2026-12-18",
+   "adId": "1000738352758245"
+  },
+  {
+   "brand": "karcher",
+   "copy": "먼지부터 쏟은 물까지 한 번에! 🌊 WD 시리즈 최대 24% OFF",
+   "official": true,
+   "pageName": "Kärcher",
+   "count": 6,
+   "start": "2026-12-14",
+   "adId": "1461842069451545"
+  },
+  {
+   "brand": "karcher",
+   "copy": "묵은 때가 싹! 💦 카처 고압세척기 최대 15% 특별 할인",
+   "official": true,
+   "pageName": "Kärcher",
+   "count": 3,
+   "start": "2026-12-14",
+   "adId": "1506111968166701"
+  },
+  {
+   "brand": "karcher",
+   "copy": "접으면 쏙! 🎒 캠핑·반려동물 필수템, 지금 30% 파격 특가",
+   "official": true,
+   "pageName": "Kärcher",
+   "count": 1,
+   "start": "2026-12-15",
+   "adId": "1467160465524860"
+  },
+  {
+   "brand": "karcher",
+   "copy": "현장 청소 시간 절반으로! ⚡ 최대 24% 할인 + 사은품 증정",
+   "official": true,
+   "pageName": "Kärcher",
+   "count": 6,
+   "start": "2026-12-14",
+   "adId": "1162963486659387"
+  },
+  {
+   "brand": "karcher",
+   "copy": "",
+   "official": true,
+   "pageName": "Kärcher",
+   "count": 1,
+   "start": "2026-11-04",
+   "adId": "4605270486387397"
+  },
+  {
+   "brand": "kleezen",
+   "copy": "끌리젠 휴대용 선풍기 미니 손 무소음 냉각 | 끌리젠 다용도 유모차 선풍기 아기 휴대용 문어발 거치형 | 끌리젠 저소음 제습기 가정용 원룸 화장실 습기제거 18L 외",
+   "official": false,
+   "pageName": "Naverplus.store",
+   "count": 1,
+   "start": "2026-06-23",
+   "adId": "1377581010893096"
+  },
+  {
+   "brand": "haan",
+   "copy": "",
+   "official": false,
+   "pageName": "한경희 논슬립 플로어",
+   "count": 1,
+   "start": "2026-08-19",
+   "adId": "3217549641774251"
+  },
+  {
+   "brand": "haan",
+   "copy": "한경희 2in1 스팀청소기 HSM-D2001A1 고온살균 물걸레 바닥청소 강력스팀 | 한경희 메가스팀 스팟클리너 습식 스팀청소기 HSP-D6010 고온 살균 육아 애견 애완 | [베스트셀러] 한경희 파워 오토슬라이서 자동채칼 전동 만능 채썰기 김장",
+   "official": false,
+   "pageName": "Naverplus.store",
+   "count": 1,
+   "start": "2026-07-19",
+   "adId": "2024946414773246"
+  },
+  {
+   "brand": "haan",
+   "copy": "한경희 업소용 스탠드 스팀다리미 MAX HSI-D220 | 한경희 스탠드형 살균 스팀다리미 HSI-D1601A1 | 한경희 리모컨형 에어쿨러 파워 냉풍기 13L 가정용 업소용 HAAN-L1800 외",
+   "official": false,
+   "pageName": "Naverplus.store",
+   "count": 1,
+   "start": "2026-05-28",
+   "adId": "1718948495763959"
+  },
+  {
+   "brand": "panasonic",
+   "copy": "파나소닉 돌츠 W음파진동 초슬림헤드 프리미엄 전동칫솔 EW-DP48 : 파나소닉 공식판매점",
+   "official": true,
+   "pageName": "파나소닉코리아",
+   "count": 2,
+   "start": "2026-12-21",
+   "adId": "2649880568819182"
+  },
+  {
+   "brand": "panasonic",
+   "copy": "261226_루믹스아카데미_신청양식",
+   "official": true,
+   "pageName": "파나소닉코리아",
+   "count": 2,
+   "start": "2026-12-21",
+   "adId": "1210000908365723"
+  },
+  {
+   "brand": "panasonic",
+   "copy": "파나소닉 홀리데이 프로모션",
+   "official": true,
+   "pageName": "파나소닉코리아",
+   "count": 2,
+   "start": "2026-12-18",
+   "adId": "1061981960251430"
+  },
+  {
+   "brand": "blackdecker",
+   "copy": "블랙앤데커 전지가위 BCPP20D1 전기 충전 전동 풀세트 | 블랙앤데커 무선 블로워 풀세트 BCBL200D1 겨울 제설 청소 벌초 대포 송풍기 | 디월트 콘크리트 타공 20V 전동 해머드릴 x 5.0Ah 배터리 1개구성 DCD7781P1 외",
+   "official": false,
+   "pageName": "Naverplus.store",
+   "count": 1,
+   "start": "2026-08-08",
+   "adId": "1033116439448369"
+  },
+  {
+   "brand": "tefal",
+   "copy": "",
+   "official": true,
+   "pageName": "Tefal 테팔",
+   "count": 5,
+   "start": "2026-12-21",
+   "adId": "1399256988823909"
+  },
+  {
+   "brand": "tefal",
+   "copy": "테팔 X 컬리 연말 감사 리빙페어",
+   "official": true,
+   "pageName": "Tefal 테팔",
+   "count": 9,
+   "start": "2026-12-23",
+   "adId": "1046644861821063"
+  },
+  {
+   "brand": "everybot",
+   "copy": "🔥 에브리봇 신제품 쓰리스핀 STEAM 출시!",
+   "official": true,
+   "pageName": "에브리봇",
+   "count": 2,
+   "start": "2026-12-11",
+   "adId": "1475649498079213"
+  },
+  {
+   "brand": "everybot",
+   "copy": "🎄 에브리봇 올해 마지막 초특가 홀리데이 세일 기획전!",
+   "official": true,
+   "pageName": "에브리봇",
+   "count": 1,
+   "start": "2026-12-10",
+   "adId": "1649281769431782"
+  },
+  {
+   "brand": "panasonic",
+   "copy": "Panasonic",
+   "official": true,
+   "pageName": "파나소닉코리아",
+   "count": 1,
+   "start": "2026-12-01",
+   "adId": "1763435372238706"
+  },
+  {
+   "brand": "panasonic",
+   "copy": "프리미엄 AI 쉐이빙",
+   "official": true,
+   "pageName": "파나소닉코리아",
+   "count": 1,
+   "start": "2026-12-01",
+   "adId": "3645114042336088"
+  },
+  {
+   "brand": "panasonic",
+   "copy": "파나소닉 나노케어",
+   "official": true,
+   "pageName": "파나소닉코리아",
+   "count": 1,
+   "start": "2026-12-01",
+   "adId": "2230928417838822"
+  },
+  {
+   "brand": "tefal",
+   "copy": "테팔 X 컬리",
+   "official": true,
+   "pageName": "Tefal 테팔",
+   "count": 1,
+   "start": "2026-12-21",
+   "adId": "1178939175094793"
+  },
+  {
+   "brand": "tefal",
+   "copy": "테팔 홀리데이세일 최대 56% 할인",
+   "official": true,
+   "pageName": "Tefal 테팔",
+   "count": 6,
+   "start": "2026-12-10",
+   "adId": "1214958457760467"
+  },
+  {
+   "brand": "tefal",
+   "copy": "혼밥도 근사하게, 테팔 얌밀✨",
+   "official": true,
+   "pageName": "Tefal 테팔",
+   "count": 2,
+   "start": "2026-12-10",
+   "adId": "1475563827579729"
+  },
+  {
+   "brand": "tefal",
+   "copy": "테팔 에어인덕션 얌밀 출시!",
+   "official": true,
+   "pageName": "Tefal 테팔",
+   "count": 1,
+   "start": "2026-12-21",
+   "adId": "1993111748317678"
+  },
+  {
+   "brand": "tefal",
+   "copy": "테팔 스팀 무선다리미 최대 51%",
+   "official": true,
+   "pageName": "Tefal 테팔",
+   "count": 1,
+   "start": "2026-12-10",
+   "adId": "1831574271247151"
+  },
+  {
+   "brand": "shark",
+   "copy": "특별한 연말 선물, 샤크 첫 구매 20% 할인! 🎄",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-24",
+   "adId": "4752739541673380"
+  },
+  {
+   "brand": "shark",
+   "copy": "✨ 완벽한 청소의 시작, 샤크 무선청소기 연말 특가",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-23",
+   "adId": "1683358676920927"
+  },
+  {
+   "brand": "shark",
+   "copy": "🧹 올겨울 청소 필수템, 이달의 쿠폰 15%!",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-21",
+   "adId": "1663883418294779"
+  },
+  {
+   "brand": "shark",
+   "copy": "🍃 높은 곳도 손쉽게, 1.5kg 초경량 청소기!",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-17",
+   "adId": "1918693485826444"
+  },
+  {
+   "brand": "shark",
+   "copy": "🪶 매일 꺼내 쓰기 좋은 1.5kg 초경량 청소기!",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-17",
+   "adId": "1846140026668732"
+  },
+  {
+   "brand": "shark",
+   "copy": "🧹 집 안 어디든 가볍게, 1.5kg 초경량 청소기!",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-17",
+   "adId": "3455164691358150"
+  },
+  {
+   "brand": "shark",
+   "copy": "✨ 매일의 청소가 편해지는 1.5kg 초경량 청소기!",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-17",
+   "adId": "1851381719467807"
+  },
+  {
+   "brand": "shark",
+   "copy": "☁️ 높은 곳까지 부담 없이, 1.5kg 초경량 청소기!",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-17",
+   "adId": "1142797978566842"
+  },
+  {
+   "brand": "shark",
+   "copy": "⚡ 가벼움과 강력함을 모두 갖춘 초경량 청소기!",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-17",
+   "adId": "1469198561994052"
+  },
+  {
+   "brand": "shark",
+   "copy": "샤크 무선청소기 에보파워 시스템 FIT+ 오토 엠티 아이보리 LC152KRIV | 샤크닌자 코리아",
+   "official": true,
+   "pageName": "Sharkhome.kr",
+   "count": 1,
+   "start": "2026-12-16",
+   "adId": "1910403813420941"
+  }
+ ]
+}
