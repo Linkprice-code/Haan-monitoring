@@ -1,5 +1,257 @@
 [
  {
+  "runAt": "2026-12-25T13:53:45.487+09:00",
+  "date": "2026-12-25",
+  "durationMs": 77674,
+  "summary": {
+   "ok": 40,
+   "skipped": 0,
+   "error": 0
+  },
+  "results": [
+   {
+    "collector": "shopping",
+    "target": "all",
+    "status": "ok",
+    "message": "업체 10곳 중 클릭 데이터 있음 10곳"
+   },
+   {
+    "collector": "shopping",
+    "target": "steamcleaner",
+    "status": "ok",
+    "message": "업체 6곳 중 클릭 데이터 있음 6곳"
+   },
+   {
+    "collector": "shopping",
+    "target": "steamiron",
+    "status": "ok",
+    "message": "업체 5곳 중 클릭 데이터 있음 5곳"
+   },
+   {
+    "collector": "shopping",
+    "target": "bedding",
+    "status": "ok",
+    "message": "업체 5곳 중 클릭 데이터 있음 5곳"
+   },
+   {
+    "collector": "blog",
+    "target": "한경희 청소기",
+    "status": "ok",
+    "message": "300건 읽음 · 새 글 42건"
+   },
+   {
+    "collector": "blog",
+    "target": "한경희 다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 18건"
+   },
+   {
+    "collector": "blog",
+    "target": "샤크 청소기",
+    "status": "ok",
+    "message": "700건 읽음 · 새 글 106건"
+   },
+   {
+    "collector": "blog",
+    "target": "샤크 다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "카처 청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 12건"
+   },
+   {
+    "collector": "blog",
+    "target": "카처 다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "비쎌 청소기",
+    "status": "ok",
+    "message": "200건 읽음 · 새 글 25건"
+   },
+   {
+    "collector": "blog",
+    "target": "비쎌 다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "에어보나 청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 2건"
+   },
+   {
+    "collector": "blog",
+    "target": "에어보나 다리미",
+    "status": "ok",
+    "message": "31건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "홈앤아트 청소기",
+    "status": "ok",
+    "message": "200건 읽음 · 새 글 15건"
+   },
+   {
+    "collector": "blog",
+    "target": "홈앤아트 다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "블랙앤데커 청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 2건"
+   },
+   {
+    "collector": "blog",
+    "target": "블랙앤데커 다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "아토케어 청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 16건"
+   },
+   {
+    "collector": "blog",
+    "target": "아토케어 다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "레이캅 청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 15건"
+   },
+   {
+    "collector": "blog",
+    "target": "레이캅 다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "보만 청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 5건"
+   },
+   {
+    "collector": "blog",
+    "target": "보만 다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 6건"
+   },
+   {
+    "collector": "blog",
+    "target": "한경희 스팀청소기",
+    "status": "ok",
+    "message": "200건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "샤크 스팀청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "카처 스팀청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "비쎌 스팀청소기",
+    "status": "ok",
+    "message": "200건 읽음 · 새 글 2건"
+   },
+   {
+    "collector": "blog",
+    "target": "에어보나 스팀청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "홈앤아트 스팀청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "한경희 스팀다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "보만 스팀다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "필립스 스팀다리미",
+    "status": "ok",
+    "message": "200건 읽음 · 새 글 29건"
+   },
+   {
+    "collector": "blog",
+    "target": "끌리젠 스팀다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 1건"
+   },
+   {
+    "collector": "blog",
+    "target": "테팔 스팀다리미",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 18건"
+   },
+   {
+    "collector": "blog",
+    "target": "한경희 침구청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "아토케어 침구청소기",
+    "status": "ok",
+    "message": "600건 읽음 · 새 글 1건"
+   },
+   {
+    "collector": "blog",
+    "target": "레이캅 침구청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 0건"
+   },
+   {
+    "collector": "blog",
+    "target": "에브리봇 침구청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 1건"
+   },
+   {
+    "collector": "blog",
+    "target": "파나소닉 침구청소기",
+    "status": "ok",
+    "message": "100건 읽음 · 새 글 9건"
+   }
+  ]
+ },
+ {
   "runAt": "2026-12-24T14:11:28.585+09:00",
   "date": "2026-12-24",
   "durationMs": 130426,
