@@ -7154,61 +7154,61 @@
   },
   "2026-12-29": {
    "haan": {
-    "all": 35,
-    "steamcleaner": 9,
-    "bedding": 4,
-    "steamiron": 11
+    "all": 53,
+    "steamcleaner": 13,
+    "bedding": 11,
+    "steamiron": 15
    },
    "shark": {
-    "all": 52,
-    "steamcleaner": 3
+    "all": 93,
+    "steamcleaner": 5
    },
    "karcher": {
-    "all": 5,
-    "steamcleaner": 3
+    "all": 8,
+    "steamcleaner": 5
    },
    "bissell": {
-    "all": 15,
-    "steamcleaner": 10
+    "all": 21,
+    "steamcleaner": 14
    },
    "airbona": {
     "all": 1
    },
    "homeart": {
-    "all": 4,
-    "steamcleaner": 4
+    "all": 6,
+    "steamcleaner": 6
    },
    "blackdecker": {
-    "all": 3
+    "all": 5
    },
    "atocare": {
-    "all": 8,
-    "bedding": 4
+    "all": 14,
+    "bedding": 9
    },
    "raycop": {
-    "all": 8,
-    "bedding": 7
+    "all": 12,
+    "bedding": 11
    },
    "bomann": {
-    "all": 7,
-    "steamiron": 5
+    "all": 12,
+    "steamiron": 9
    },
    "philips": {
-    "steamiron": 16
+    "steamiron": 24
    },
    "kleezen": {
-    "steamiron": 3
+    "steamiron": 6
    },
    "tefal": {
-    "steamiron": 8
+    "steamiron": 9
    },
    "everybot": {
-    "bedding": 1
+    "bedding": 2
    },
    "panasonic": {
-    "bedding": 5
+    "bedding": 6
    }
   }
  },
- "updatedAt": "2026-12-29T10:40:52.039+09:00"
+ "updatedAt": "2026-12-29T15:09:03.163+09:00"
 }
