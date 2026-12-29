@@ -21,7 +21,10 @@
   </div>
 </header>
 <section class="filters wrap">
-  <label>기간 <span class="seg" id="weeks"><button data-n="8">8주</button><button data-n="12">12주</button><button data-n="26">26주</button></span></label>
+  <label>보기 <span class="seg" id="unit"><button data-u="week">주별</button><button data-u="day">일별</button></span></label>
+  <label for="date">기준일 <input type="date" id="date"></label>
+  <span class="seg"><button id="prev" aria-label="이전 날짜">◀</button><button id="next" aria-label="다음 날짜">▶</button><button id="latest">최신</button></span>
+  <label>기간 <span class="seg" id="weeks"></span></label>
   <div class="chips" id="chips"></div>
 </section>
 <main class="wrap" id="main"></main>

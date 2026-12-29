@@ -22,7 +22,7 @@ const headersOf = (pre) => {
 /* ---------------- 쇼핑인사이트 ---------------- */
 // 값은 클릭 수가 아니라 조회 묶음 안의 상대값이고 한 번에 5개까지만 조회된다.
 // 그래서 모든 묶음에 같은 기준 검색어(anchor)를 넣고, 그 값으로 묶음끼리 척도를 맞춘다.
-async function shoppingSeries(headers, anchorKw, keywords, start) {
+async function shoppingSeries(headers, anchorKw, keywords, start, unit) { // unit: 'week' | 'date'
   const out = {};
   let ref = null;
   const rest = keywords.filter((k) => k !== anchorKw);
@@ -30,10 +30,10 @@ async function shoppingSeries(headers, anchorKw, keywords, start) {
     const group = [anchorKw, ...rest.slice(i, i + 4)];
     const j = await fetchJson(`${API}/shopping/v1/category/keywords`, {
       method: 'POST', headers: { ...headers, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ startDate: start, endDate: TODAY, timeUnit: 'week', category: cfg.shopping.category, keyword: group.map((k, n) => ({ name: `k${n}`, param: [k] })) }),
+      body: JSON.stringify({ startDate: start, endDate: TODAY, timeUnit: unit, category: cfg.shopping.category, keyword: group.map((k, n) => ({ name: `k${n}`, param: [k] })) }),
     });
     const got = group.map(() => ({}));
-    for (const r of j.results || []) for (const d of r.data || []) { const w = monday(d.period); const o = got[+r.title.slice(1)]; o[w] = (o[w] || 0) + d.ratio; }
+    for (const r of j.results || []) for (const d of r.data || []) { const w = unit === 'week' ? monday(d.period) : d.period; const o = got[+r.title.slice(1)]; o[w] = (o[w] || 0) + d.ratio; }
     const sum = Object.values(got[0]).reduce((a, x) => a + x, 0);
     if (!sum) throw new Error(`기준 검색어 '${anchorKw}' 클릭 데이터가 없어 척도를 맞출 수 없음`);
     if (ref == null) { ref = sum; out[anchorKw] = got[0]; }
@@ -57,11 +57,17 @@ async function collectShopping() {
     if (!headers) { log('shopping', t.id, 'skipped', 'NAVER_CLIENT_ID/SECRET 미설정'); continue; }
     try {
       const kws = [...new Set(t.brands.flatMap(t.words))];
-      const s = await shoppingSeries(headers, t.anchor, kws, start);
+      const s = await shoppingSeries(headers, t.anchor, kws, start, 'week');
       const series = Object.fromEntries(t.brands.map((b) => [b.id, addUp(t.words(b).map((k) => s[k]))]));
-      tables[t.id] = { updatedAt: kstIso(), startDate: start, endDate: TODAY, words: Object.fromEntries(t.brands.map((b) => [b.id, t.words(b)])), series, ...(t.generic ? { generic: s[t.anchor] } : {}) };
+      tables[t.id] = { updatedAt: kstIso(), startDate: start, endDate: TODAY, words: Object.fromEntries(t.brands.map((b) => [b.id, t.words(b)])), series, ...(t.generic ? { generic: s[t.anchor] } : {}), ...(old.tables[t.id]?.days ? { days: old.tables[t.id].days } : {}) };
       const n = Object.values(series).filter((o) => Object.values(o).some((v) => v > 0)).length;
       log('shopping', t.id, 'ok', `업체 ${t.brands.length}곳 중 클릭 데이터 있음 ${n}곳`);
+      // 일별 값(주별과 척도가 다른 별도 상대값). 실패해도 주별 값은 그대로 저장
+      try {
+        const d = await shoppingSeries(headers, t.anchor, kws, start, 'date');
+        tables[t.id].days = { updatedAt: kstIso(), startDate: start, endDate: TODAY, series: Object.fromEntries(t.brands.map((b) => [b.id, addUp(t.words(b).map((k) => d[k]))])), ...(t.generic ? { generic: d[t.anchor] } : {}) };
+        log('shopping', `${t.id} 일별`, 'ok', `${start}부터`);
+      } catch (e) { log('shopping', `${t.id} 일별`, 'error', e.message); }
     } catch (e) { log('shopping', t.id, 'error', e.message); } // 실패하면 직전 값 유지
   }
   if (Object.keys(tables).length) writeJson(file, { category: cfg.shopping.category, categoryName: cfg.shopping.categoryName, tables });
