@@ -4,217 +4,217 @@
    "brand": "haan",
    "scope": "all",
    "from": "2026-12-06",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "한경희 다리미": {
    "brand": "haan",
    "scope": "all",
    "from": "2026-10-14",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "샤크 청소기": {
    "brand": "shark",
    "scope": "all",
    "from": "2026-12-18",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "샤크 다리미": {
    "brand": "shark",
    "scope": "all",
    "from": "2026-06-29",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "카처 청소기": {
    "brand": "karcher",
    "scope": "all",
    "from": "2026-10-15",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "카처 다리미": {
    "brand": "karcher",
    "scope": "all",
    "from": "2026-06-29",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "비쎌 청소기": {
    "brand": "bissell",
    "scope": "all",
    "from": "2026-11-02",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "비쎌 다리미": {
    "brand": "bissell",
    "scope": "all",
    "from": "2026-06-29",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "에어보나 청소기": {
    "brand": "airbona",
    "scope": "all",
    "from": "2026-06-29",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "에어보나 다리미": {
    "brand": "airbona",
    "scope": "all",
    "from": "2026-06-29",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "홈앤아트 청소기": {
    "brand": "homeart",
    "scope": "all",
    "from": "2026-11-27",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "홈앤아트 다리미": {
    "brand": "homeart",
    "scope": "all",
    "from": "2026-06-29",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "블랙앤데커 청소기": {
    "brand": "blackdecker",
    "scope": "all",
    "from": "2026-08-25",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "블랙앤데커 다리미": {
    "brand": "blackdecker",
    "scope": "all",
    "from": "2026-06-29",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "아토케어 청소기": {
    "brand": "atocare",
    "scope": "all",
    "from": "2026-10-20",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "아토케어 다리미": {
    "brand": "atocare",
    "scope": "all",
    "from": "2026-06-29",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "레이캅 청소기": {
    "brand": "raycop",
    "scope": "all",
    "from": "2026-09-08",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "레이캅 다리미": {
    "brand": "raycop",
    "scope": "all",
    "from": "2026-06-29",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "보만 청소기": {
    "brand": "bomann",
    "scope": "all",
    "from": "2026-07-18",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "보만 다리미": {
    "brand": "bomann",
    "scope": "all",
    "from": "2026-09-19",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "한경희 스팀청소기": {
    "brand": "haan",
    "scope": "steamcleaner",
    "from": "2026-10-30",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "샤크 스팀청소기": {
    "brand": "shark",
    "scope": "steamcleaner",
    "from": "2026-09-01",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "카처 스팀청소기": {
    "brand": "karcher",
    "scope": "steamcleaner",
    "from": "2026-07-17",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "비쎌 스팀청소기": {
    "brand": "bissell",
    "scope": "steamcleaner",
    "from": "2026-10-18",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "에어보나 스팀청소기": {
    "brand": "airbona",
    "scope": "steamcleaner",
    "from": "2026-06-29",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "홈앤아트 스팀청소기": {
    "brand": "homeart",
    "scope": "steamcleaner",
    "from": "2026-09-01",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "한경희 스팀다리미": {
    "brand": "haan",
    "scope": "steamiron",
    "from": "2026-10-13",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "보만 스팀다리미": {
    "brand": "bomann",
    "scope": "steamiron",
    "from": "2026-09-19",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "필립스 스팀다리미": {
    "brand": "philips",
    "scope": "steamiron",
    "from": "2026-11-15",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "끌리젠 스팀다리미": {
    "brand": "kleezen",
    "scope": "steamiron",
    "from": "2026-09-17",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "테팔 스팀다리미": {
    "brand": "tefal",
    "scope": "steamiron",
    "from": "2026-10-20",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "한경희 침구청소기": {
    "brand": "haan",
    "scope": "bedding",
    "from": "2026-10-07",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "아토케어 침구청소기": {
    "brand": "atocare",
    "scope": "bedding",
    "from": "2026-12-16",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "레이캅 침구청소기": {
    "brand": "raycop",
    "scope": "bedding",
    "from": "2026-09-05",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "에브리봇 침구청소기": {
    "brand": "everybot",
    "scope": "bedding",
    "from": "2026-06-29",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "파나소닉 침구청소기": {
    "brand": "panasonic",
    "scope": "bedding",
    "from": "2026-06-29",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   }
  },
  "days": {
@@ -7252,13 +7252,13 @@
     "steamiron": 23
    },
    "philips": {
-    "steamiron": 46
+    "steamiron": 47
    },
    "kleezen": {
     "steamiron": 15
    },
    "tefal": {
-    "steamiron": 17
+    "steamiron": 18
    },
    "everybot": {
     "bedding": 3
@@ -7327,58 +7327,114 @@
   },
   "2027-01-01": {
    "haan": {
-    "all": 38,
-    "bedding": 9,
-    "steamcleaner": 15,
-    "steamiron": 11
+    "all": 75,
+    "bedding": 15,
+    "steamcleaner": 31,
+    "steamiron": 18
    },
    "shark": {
-    "all": 48,
-    "steamcleaner": 1
+    "all": 85,
+    "steamcleaner": 2
    },
    "karcher": {
-    "all": 7,
-    "steamcleaner": 5
+    "all": 13,
+    "steamcleaner": 7
    },
    "bissell": {
-    "all": 18,
-    "steamcleaner": 14
+    "all": 30,
+    "steamcleaner": 21
    },
    "airbona": {
-    "all": 1
+    "all": 2,
+    "steamcleaner": 1
+   },
+   "homeart": {
+    "all": 11,
+    "steamcleaner": 8
+   },
+   "blackdecker": {
+    "all": 12
+   },
+   "atocare": {
+    "all": 13,
+    "bedding": 7
+   },
+   "raycop": {
+    "all": 7,
+    "bedding": 7
+   },
+   "bomann": {
+    "all": 15,
+    "steamiron": 13
+   },
+   "philips": {
+    "steamiron": 29
+   },
+   "kleezen": {
+    "steamiron": 8
+   },
+   "tefal": {
+    "steamiron": 24
+   },
+   "panasonic": {
+    "bedding": 4
+   }
+  },
+  "2027-01-02": {
+   "haan": {
+    "all": 70,
+    "bedding": 17,
+    "steamcleaner": 22,
+    "steamiron": 15
+   },
+   "shark": {
+    "all": 65,
+    "steamcleaner": 4
+   },
+   "karcher": {
+    "all": 2,
+    "steamcleaner": 2
+   },
+   "bissell": {
+    "all": 15,
+    "steamcleaner": 8
+   },
+   "airbona": {
+    "all": 2,
+    "steamcleaner": 1
    },
    "homeart": {
     "all": 7,
-    "steamcleaner": 4
+    "steamcleaner": 6
    },
    "blackdecker": {
-    "all": 5
+    "all": 11
    },
    "atocare": {
-    "all": 7,
-    "bedding": 2
+    "all": 9,
+    "bedding": 6
    },
    "raycop": {
-    "all": 3,
-    "bedding": 3
+    "all": 4,
+    "bedding": 4
    },
    "bomann": {
-    "all": 12,
-    "steamiron": 11
+    "all": 10,
+    "steamiron": 9
    },
    "philips": {
-    "steamiron": 20
+    "steamiron": 24
    },
    "kleezen": {
-    "steamiron": 3
+    "steamiron": 5
    },
    "tefal": {
-    "steamiron": 17
+    "steamiron": 14
    },
    "panasonic": {
     "bedding": 3
    }
   }
  },
- "updatedAt": "2027-01-01T14:40:46.161+09:00"
+ "updatedAt": "2027-01-02T14:05:17.627+09:00"
 }
